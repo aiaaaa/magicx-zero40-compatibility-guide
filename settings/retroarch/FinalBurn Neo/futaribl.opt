@@ -1,0 +1,4 @@
+# Game-options fragment from the tested core. Use matching core option names.
+fbneo-cpu-speed-adjust = "100%"
+fbneo-fixed-frameskip = "0"
+fbneo-frameskip-type = "disabled"

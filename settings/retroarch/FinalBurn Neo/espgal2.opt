@@ -1,0 +1,7 @@
+# Game-options fragment from the tested core. Use matching core option names.
+fbneo-cpu-speed-adjust = "100%"
+fbneo-dipswitch-espgal2-Blitter_Delay = "Off"
+fbneo-dipswitch-espgal2-Blitter_Timing = "Accurate (Buffis)"
+fbneo-dipswitch-espgal2-Thread_Blitter = "On"
+fbneo-fixed-frameskip = "0"
+fbneo-frameskip-type = "disabled"

@@ -1,0 +1,14 @@
+{
+  "snapshot_date": "2026-12-12",
+  "reference_stock_tate_entries": 480,
+  "reference_current_tate_entries": 921,
+  "manual_tate_additions": 441,
+  "arcade_additions": 432,
+  "dreamcast_additions": 7,
+  "android_tate_additions": 1,
+  "x68000_additions": 1,
+  "current_omit_entries": 58,
+  "public_catalogue_entries": 510,
+  "nds_in_scope": false,
+  "dos_in_scope": false
+}

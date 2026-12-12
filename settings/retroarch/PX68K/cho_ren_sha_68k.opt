@@ -1,0 +1,8 @@
+# Game-options fragment; retain your existing PX68k BIOS/disk setup.
+px68k_adjust_frame_rates = "enabled"
+px68k_aspect_ratio = "4:3"
+px68k_bg_wait = "enabled"
+px68k_cpu_emulation = "C68K (Fast)"
+px68k_cpuspeed = "10Mhz"
+px68k_frameskip = "Full Frame"
+px68k_ramsize = "2MB"

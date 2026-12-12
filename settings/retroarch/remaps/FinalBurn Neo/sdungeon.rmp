@@ -1,0 +1,7 @@
+# Merge these keys into your existing game override/remap. Do not replace the whole file.
+input_libretro_device_p1 = "1"
+input_player1_analog_dpad_mode = "1"
+input_player1_btn_a = "20"
+input_player1_btn_b = "22"
+input_player1_btn_x = "23"
+input_player1_btn_y = "21"

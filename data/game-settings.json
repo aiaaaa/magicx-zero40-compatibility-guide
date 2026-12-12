@@ -1,0 +1,4181 @@
+{
+  "snapshot_date": "2026-12-12",
+  "instruction": "Merge listed fragments; absence of a fragment means no relevant explicit override captured, not that every default is known. Unresolved entries are diagnostic settings, not working recommendations.",
+  "games": [
+    {
+      "id": "005",
+      "title": "005",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "progolf",
+      "title": "18 Holes Pro Golf (set 1)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "1945kiii",
+      "title": "1945k III (newer, OPCX2 PCB)",
+      "status": "retained_short_check",
+      "core_key": "fbneo",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "slspirit",
+      "title": "1945KIII family · Solite Spirits",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "bowl3d",
+      "title": "3-D Bowling",
+      "status": "retained_short_check",
+      "core_key": "mame2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "4in1",
+      "title": "4 Fun in 1",
+      "status": "retained_short_check",
+      "core_key": "mame2003_plus",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "mag_day",
+      "title": "A Day In Space (31/03/87)",
+      "status": "unresolved",
+      "core_key": "mame2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "android_sawblades",
+      "title": "A Slight Chance of Sawblades (1.48.0)",
+      "status": "user_accepted",
+      "core_key": "sawblades-sa",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "adcanoe",
+      "title": "Adventure Canoe",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "sncwgltd",
+      "title": "Aero Fighters Special (USA)",
+      "status": "unresolved",
+      "core_key": "mame2003_plus",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "aerofgtsg",
+      "title": "Aero Fighters Special (VER 1.00G)",
+      "status": "unresolved",
+      "core_key": "mame2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "agallet",
+      "title": "Air Gallet (Europe)",
+      "status": "stock_retained",
+      "core_key": "fbneo",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "aafb",
+      "title": "All American Football (Leland, rev E)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "shettle",
+      "title": "Alone Shettle Crew",
+      "status": "retained_short_check",
+      "core_key": "mame2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "alphaho",
+      "title": "Alpha Fighter / Head On",
+      "status": "retained_short_check",
+      "core_key": "mame2003_plus",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "altair",
+      "title": "Altair",
+      "status": "retained_short_check",
+      "core_key": "mame2010",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "altair2",
+      "title": "Altair II",
+      "status": "retained_short_check",
+      "core_key": "mame2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "androidp",
+      "title": "Android (prototype, later build)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "andromed",
+      "title": "Andromeda SS (Japan?)",
+      "status": "retained_short_check",
+      "core_key": "mame2003_plus",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "cadanglr",
+      "title": "Angler Dangler (DECO Cassette) (US)",
+      "status": "retained_short_check",
+      "core_key": "mame2003_plus",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "argus",
+      "title": "Argus",
+      "status": "retained_short_check",
+      "core_key": "fbneo",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "arkanoid",
+      "title": "Arkanoid (World, older)",
+      "status": "retained_short_check",
+      "core_key": "fbneo",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "arknoid2",
+      "title": "Arkanoid: Revenge of DOH (World)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "castfant",
+      "title": "Astro Fantasia (DECO Cassette) (US)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "astrof",
+      "title": "Astro Fighter (set 1)",
+      "status": "retained_short_check",
+      "core_key": "mame2003_plus",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "astrowar",
+      "title": "Astro Wars (set 1)",
+      "status": "retained_short_check",
+      "core_key": "mame2010",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "attckufo",
+      "title": "Attack UFO",
+      "status": "retained_short_check",
+      "core_key": "mame2010",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "au",
+      "title": "Au (location test)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "ballbomb",
+      "title": "Balloon Bomber",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "barrier",
+      "title": "Barrier",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "bcruzm12",
+      "title": "Battle Cruiser M-12",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "dc_battle_crust",
+      "title": "Battle Crust",
+      "status": "user_accepted",
+      "core_key": "flycast-battlecrust-sa",
+      "cpu_mode": "inherit",
+      "settings_files": [
+        "settings/flycast/reference-performance.ini",
+        "settings/flycast/game-rotation.ini",
+        "settings/flycast/battle-crust-startup.ini"
+      ]
+    },
+    {
+      "id": "bikkuric",
+      "title": "Bikkuri Card (Japan)",
+      "status": "unresolved",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "birdtry",
+      "title": "Birdie Try (Japan, revision 2, revision 1 MCU)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "blackhol",
+      "title": "Black Hole (EFG Sanremo)",
+      "status": "retained_short_check",
+      "core_key": "mame2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "blazer",
+      "title": "Blazer (Japan)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "block",
+      "title": "Block Block (World 911219 Joystick)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "blockcar",
+      "title": "Block Carnival / Thunder & Lightning 2",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "blockgal",
+      "title": "Block Gal (MC-8123B, 317-0029)",
+      "status": "unresolved",
+      "core_key": "mame2003_plus",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "bmxstunts",
+      "title": "BMX Stunts",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "boonggab",
+      "title": "Boong-Ga Boong-Ga (Spank'em!)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "brdrline",
+      "title": "Borderline",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "botanic",
+      "title": "Botanic (English / Spanish)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "cbdash",
+      "title": "Boulder Dash (DECO Cassette) (US)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "bowlrama",
+      "title": "Bowl-O-Rama (Rev 1.0)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "bowler",
+      "title": "Bowling Alley",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "brvbladeg",
+      "title": "Brave Blade (VER 1.40G)",
+      "status": "unresolved",
+      "core_key": "mame2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "brvblade",
+      "title": "Brave Blade (World)",
+      "status": "unresolved",
+      "core_key": "mame2003_plus",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "breakout",
+      "title": "Breakout",
+      "status": "retained_short_check",
+      "core_key": "dice",
+      "cpu_mode": "performance",
+      "settings_files": [
+        "settings/retroarch/DICE/breakout.cfg"
+      ]
+    },
+    {
+      "id": "brickzn",
+      "title": "Brick Zone (v6.0, Joystick)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "btime",
+      "title": "Burger Time (Data East set 1)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "cbtime",
+      "title": "Burger Time (DECO Cassette) (US)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "cburnrub",
+      "title": "Burnin' Rubber (DECO Cassette) (US) (set 1)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "cannballv",
+      "title": "Cannon Ball (Yun Sung, vertical)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "carhntds",
+      "title": "Car Hunt / Deep Scan (France)",
+      "status": "retained_short_check",
+      "core_key": "mame2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "carjmbre",
+      "title": "Car Jamboree",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "catnmous",
+      "title": "Cat and Mouse (type 02 program)",
+      "status": "unresolved",
+      "core_key": "mame2026",
+      "cpu_mode": "performance",
+      "settings_files": [
+        "settings/retroarch/MAME/catnmous.cfg"
+      ]
+    },
+    {
+      "id": "catacomb",
+      "title": "Catacomb",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "challeng",
+      "title": "Challenger",
+      "status": "retained_short_check",
+      "core_key": "mame2003_plus",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "cfarm",
+      "title": "Chicken Farm (Version 2.0)",
+      "status": "retained_short_check",
+      "core_key": "mame2010",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "cho_ren_sha_68k",
+      "title": "Cho Ren Sha 68K (Japan, 1995)",
+      "status": "user_accepted",
+      "core_key": "px68k",
+      "cpu_mode": "inherit",
+      "settings_files": [
+        "settings/retroarch/PX68K/cho_ren_sha_68k.cfg",
+        "settings/retroarch/PX68K/cho_ren_sha_68k.opt"
+      ]
+    },
+    {
+      "id": "cgraplop",
+      "title": "Cluster Buster (DECO Cassette) (US)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "cocoloco",
+      "title": "Coco Loco (set 1)",
+      "status": "retained_short_check",
+      "core_key": "mame2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "complexx",
+      "title": "Complex X",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "cosmica",
+      "title": "Cosmic Alien (version II, set 1)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "cosmos",
+      "title": "Cosmos",
+      "status": "retained_short_check",
+      "core_key": "mame2003_plus",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "crbaloon",
+      "title": "Crazy Balloon (set 1)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "ckong",
+      "title": "Crazy Kong",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "ckongpt2",
+      "title": "Crazy Kong Part II (set 1)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "saturn_crimewave_jp",
+      "title": "Crimewave",
+      "status": "unresolved",
+      "core_key": "yabasanshioro2-sa",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "curvebal",
+      "title": "Curve Ball",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "bronx",
+      "title": "Cycle Shooting",
+      "status": "retained_short_check",
+      "core_key": "mame2003_plus",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "cyvern",
+      "title": "Cyvern - The Dragon Weapons (US)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "ddayjlc",
+      "title": "D-Day (Jaleco, set 1)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "dai3wksi",
+      "title": "Dai 3 Wakusei (Japan)",
+      "status": "retained_short_check",
+      "core_key": "mame2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "dambustr",
+      "title": "Dambusters (US, set 1)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "dfeveron",
+      "title": "Dangun Feveron (Japan, 98/09/17 VER.)",
+      "status": "stock_retained",
+      "core_key": "mame2003_plus",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "darkwar",
+      "title": "Dark Warrior",
+      "status": "retained_short_check",
+      "core_key": "mame2003_plus",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "darwin",
+      "title": "Darwin 4078 (Japan)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "dazzler",
+      "title": "Dazzler",
+      "status": "retained_short_check",
+      "core_key": "mame2003_plus",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "redufo",
+      "title": "Defend the Terra Attack on the Red UFO",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "devzone",
+      "title": "Devil Zone",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "digger",
+      "title": "Digger",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "diggerc",
+      "title": "Digger (CVS)",
+      "status": "retained_short_check",
+      "core_key": "mame2003_plus",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "discoboy",
+      "title": "Disco Boy",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "disco",
+      "title": "Disco No.1",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "cdiscon1",
+      "title": "Disco No.1 (DECO Cassette) (US)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "ddonpach",
+      "title": "DoDonPachi (World, 1997 2/ 5 Master Ver.)",
+      "status": "stock_retained",
+      "core_key": "fbneo",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "dfkbl",
+      "title": "DoDonPachi Dai-Fukkatsu Black Label (Japan, 2010/1/18 BLACK LABEL)",
+      "status": "unresolved",
+      "core_key": "fbneo2026",
+      "cpu_mode": "performance",
+      "settings_files": [
+        "settings/retroarch/FinalBurn Neo/dfkbl.cfg"
+      ]
+    },
+    {
+      "id": "ddpdfk",
+      "title": "DoDonPachi Dai-Fukkatsu Ver 1.5 (Japan, 2008/06/23 MASTER VER 1.5)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "performance",
+      "settings_files": [
+        "settings/retroarch/FinalBurn Neo/ddpdfk.cfg",
+        "settings/retroarch/FinalBurn Neo/ddpdfk.opt"
+      ]
+    },
+    {
+      "id": "ddpdoj",
+      "title": "DoDonPachi Dai-Ou-Jou (Japan, 2002.04.05.Master Ver, 68k Label V101)",
+      "status": "stock_retained",
+      "core_key": "fbalpha",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "ddpdojt",
+      "title": "DoDonPachi Dai-Ou-Jou Tamashii (V201, China)",
+      "status": "unresolved",
+      "core_key": "fbneo2026",
+      "cpu_mode": "performance",
+      "settings_files": [
+        "settings/retroarch/FinalBurn Neo/ddpdojt.cfg"
+      ]
+    },
+    {
+      "id": "ddp2",
+      "title": "DoDonPachi II - Bee Storm (World, ver. 102)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "performance",
+      "settings_files": [
+        "settings/retroarch/FinalBurn Neo/ddp2.opt"
+      ]
+    },
+    {
+      "id": "dommy",
+      "title": "Dommy",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "dkong",
+      "title": "Donkey Kong (US set 1)",
+      "status": "retained_short_check",
+      "core_key": "fbneo",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "dkong3",
+      "title": "Donkey Kong 3 (US)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "dkongjr",
+      "title": "Donkey Kong Junior (US set F-2)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "donpachi",
+      "title": "DonPachi (US)",
+      "status": "stock_retained",
+      "core_key": "fbneo",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "dorachan",
+      "title": "Dora-chan (Japan)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "dblewing",
+      "title": "Double Wings (set 1)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "android_downwell",
+      "title": "Downwell",
+      "status": "owner_reported_working_still_omit",
+      "core_key": "downwell-sa",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "draco",
+      "title": "Draco",
+      "status": "unresolved",
+      "core_key": "mame2010",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "dragnblz",
+      "title": "Dragon Blaze",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "drakton",
+      "title": "Drakton (DK conversion)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "dc_dux",
+      "title": "DUX",
+      "status": "user_accepted",
+      "core_key": "flycast-tate-sa",
+      "cpu_mode": "inherit",
+      "settings_files": [
+        "settings/flycast/reference-performance.ini",
+        "settings/flycast/game-rotation.ini"
+      ]
+    },
+    {
+      "id": "eeekk",
+      "title": "Eeekk!",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "efdt",
+      "title": "El Fin Del Tiempo",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "enigma2",
+      "title": "Enigma II",
+      "status": "retained_short_check",
+      "core_key": "mame2003_plus",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "esprade",
+      "title": "ESP Ra.De. (World, 1998 4/22 International Ver.)",
+      "status": "stock_retained",
+      "core_key": "fbneo",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "espgal",
+      "title": "Espgaluda (2003/10/15 Master Ver)",
+      "status": "stock_retained",
+      "core_key": "fbneo",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "espgal2",
+      "title": "Espgaluda II (Japan, 2005/11/14.MASTER VER.)",
+      "status": "user_accepted",
+      "core_key": "fbneo2026",
+      "cpu_mode": "performance",
+      "settings_files": [
+        "settings/retroarch/FinalBurn Neo/espgal2.cfg",
+        "settings/retroarch/FinalBurn Neo/espgal2.opt"
+      ]
+    },
+    {
+      "id": "cexplore",
+      "title": "Explorer (DECO Cassette) (US)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "failgate",
+      "title": "Fail Gate",
+      "status": "retained_short_check",
+      "core_key": "mame2026",
+      "cpu_mode": "performance",
+      "settings_files": [
+        "settings/retroarch/MAME/failgate.cfg"
+      ]
+    },
+    {
+      "id": "fantasia",
+      "title": "Fantasia (940429 PCB, set 1)",
+      "status": "retained_short_check",
+      "core_key": "mame2003_plus",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "fantastc",
+      "title": "Fantastic (Galaga conversion on Galaxian hardware)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "fastlane",
+      "title": "Fast Lane",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "fcombat",
+      "title": "Field Combat",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "fgoal",
+      "title": "Field Goal (set 1)",
+      "status": "retained_short_check",
+      "core_key": "mame2010",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "cfghtice",
+      "title": "Fighting Ice Hockey (DECO Cassette) (US)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "fireshrk",
+      "title": "Fire Shark",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "firetrk",
+      "title": "Fire Truck / Smokey Joe (PROM version)",
+      "status": "retained_short_check",
+      "core_key": "mame2003_plus",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "fiveside",
+      "title": "Five a Side Soccer (ver UAA)",
+      "status": "unresolved",
+      "core_key": "mame2010",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "cfboy0a1",
+      "title": "Flash Boy (vertical) (DECO Cassette MD) (No.12/Ver.0/Set.1,Japan)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "cflyball",
+      "title": "Flying Ball (DECO Cassette) (US)",
+      "status": "unresolved",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "fourplay",
+      "title": "Four Play",
+      "status": "retained_short_check",
+      "core_key": "mame2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "freeze",
+      "title": "Freeze",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "gstream",
+      "title": "G-Stream G2020",
+      "status": "unresolved",
+      "core_key": "fbneo2026",
+      "cpu_mode": "performance",
+      "settings_files": [
+        "settings/retroarch/FinalBurn Neo/gstream.cfg"
+      ]
+    },
+    {
+      "id": "gaiapols",
+      "title": "Gaiapolis (ver EAF)",
+      "status": "unresolved",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "gground",
+      "title": "Gain Ground (World, 3 Players, Floppy Based, FD1094 317-0058-03d Rev A)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "performance",
+      "settings_files": [
+        "settings/retroarch/FinalBurn Neo/gground.cfg"
+      ]
+    },
+    {
+      "id": "galactic",
+      "title": "Galactica - Batalha Espacial",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "galaxia",
+      "title": "Galaxia (set 1)",
+      "status": "retained_short_check",
+      "core_key": "mame2010",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "mimonkey",
+      "title": "Galaxian · Mighty Monkey",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "galxwars",
+      "title": "Galaxy Wars (Universal set 1)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "galsnew",
+      "title": "Gals Panic (Export, EXPRO-02 PCB)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "galpanic",
+      "title": "Gals Panic (unprotected, ver. 2.0)",
+      "status": "retained_short_check",
+      "core_key": "mame2003_plus",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "galpani3",
+      "title": "Gals Panic 3 (Euro)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "performance",
+      "settings_files": [
+        "settings/retroarch/FinalBurn Neo/galpani3.cfg"
+      ]
+    },
+    {
+      "id": "geebee",
+      "title": "Gee Bee (Japan)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "gekirido",
+      "title": "Gekirindan (Japan)",
+      "status": "stock_retained",
+      "core_key": "mame2003",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "gemcrush",
+      "title": "Gemcrush (Japan, prototype)",
+      "status": "retained_short_check",
+      "core_key": "mame2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "getaway",
+      "title": "Get A Way (upright)",
+      "status": "retained_short_check",
+      "core_key": "mame2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "dc_ghost_blade",
+      "title": "Ghost Blade",
+      "status": "unresolved",
+      "core_key": "redream-sa",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "gmgalax",
+      "title": "Ghostmuncher Galaxian (bootleg)",
+      "status": "retained_short_check",
+      "core_key": "mame2003_plus",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "ghox",
+      "title": "Ghox (spinner)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "performance",
+      "settings_files": [
+        "settings/retroarch/FinalBurn Neo/ghox.cfg"
+      ]
+    },
+    {
+      "id": "gigas",
+      "title": "Gigas (MC-8123, 317-5002)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "gigasm2",
+      "title": "Gigas Mark II (MC-8123, 317-5002)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "goindolj",
+      "title": "Goindol (SunA, Japan)",
+      "status": "retained_short_check",
+      "core_key": "mame2003_plus",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "goldbug",
+      "title": "Gold Bug",
+      "status": "retained_short_check",
+      "core_key": "mame2003_plus",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "grasspin",
+      "title": "Grasspin",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "gseeker",
+      "title": "Grid Seeker: Project Storm Hammer (Ver 1.3O)",
+      "status": "unresolved",
+      "core_key": "fbneo2026",
+      "cpu_mode": "performance",
+      "settings_files": [
+        "settings/retroarch/FinalBurn Neo/gseeker.cfg"
+      ]
+    },
+    {
+      "id": "gundealr",
+      "title": "Gun Dealer",
+      "status": "retained_short_check",
+      "core_key": "mame2003_plus",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "gnbarich",
+      "title": "Gunbarich",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "gunbird",
+      "title": "Gunbird (World)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "dc_gunbird_2",
+      "title": "Gunbird 2",
+      "status": "user_accepted",
+      "core_key": "flycast-tate-sa",
+      "cpu_mode": "inherit",
+      "settings_files": [
+        "settings/flycast/reference-performance.ini",
+        "settings/flycast/game-rotation.ini"
+      ]
+    },
+    {
+      "id": "gunbird2",
+      "title": "Gunbird 2 (set 1)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "gunlock",
+      "title": "Gunlock (Ver 2.3O 1994/01/20)",
+      "status": "unresolved",
+      "core_key": "fbneo2026",
+      "cpu_mode": "performance",
+      "settings_files": [
+        "settings/retroarch/FinalBurn Neo/gunlock.cfg"
+      ]
+    },
+    {
+      "id": "guwange",
+      "title": "Guwange (Japan, 1999 6/24 Master Ver 16:55)",
+      "status": "stock_retained",
+      "core_key": "fbneo",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "harem",
+      "title": "Harem",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "headoni",
+      "title": "Head On (Irem, M-15 Hardware)",
+      "status": "retained_short_check",
+      "core_key": "mame2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "headon2sl",
+      "title": "Head On 2 (Sega Slimline)",
+      "status": "retained_short_check",
+      "core_key": "mame2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "headonn",
+      "title": "Head On N",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "heartatk",
+      "title": "Heart Attack",
+      "status": "retained_short_check",
+      "core_key": "mame2003_plus",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "heiankyo",
+      "title": "Heiankyo Alien",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "helifire",
+      "title": "HeliFire (set 1)",
+      "status": "retained_short_check",
+      "core_key": "mame2003_plus",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "hero",
+      "title": "Hero",
+      "status": "retained_short_check",
+      "core_key": "mame2010",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "hexpool",
+      "title": "Hex Pool (Shinkai)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "chwy",
+      "title": "Highway Chase (DECO Cassette) (US)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "hstennis",
+      "title": "Hot Shots Tennis (v1.1)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "hunchbak",
+      "title": "Hunchback (set 1)",
+      "status": "retained_short_check",
+      "core_key": "mame2010",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "huncholy",
+      "title": "Hunchback Olympic",
+      "status": "retained_short_check",
+      "core_key": "mame2010",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "ibara",
+      "title": "Ibara (Japan, 2005/03/22 MASTER VER.., '06. 3. 7 ver.)",
+      "status": "unresolved",
+      "core_key": "fbneo2026",
+      "cpu_mode": "performance",
+      "settings_files": [
+        "settings/retroarch/FinalBurn Neo/ibara.cfg"
+      ]
+    },
+    {
+      "id": "ibarablk",
+      "title": "Ibara Kuro Black Label (Japan, 2006/02/06. MASTER VER.)",
+      "status": "unresolved",
+      "core_key": "fbneo2026",
+      "cpu_mode": "performance",
+      "settings_files": [
+        "settings/retroarch/FinalBurn Neo/ibarablk.cfg"
+      ]
+    },
+    {
+      "id": "igmo",
+      "title": "IGMO",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "dc_ikaruga",
+      "title": "Ikaruga",
+      "status": "user_accepted",
+      "core_key": "flycast-tate-sa",
+      "cpu_mode": "inherit",
+      "settings_files": [
+        "settings/flycast/reference-performance.ini",
+        "settings/flycast/game-rotation.ini"
+      ]
+    },
+    {
+      "id": "invrvnge",
+      "title": "Invader's Revenge (set 1)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "invinco",
+      "title": "Invinco",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "invcarht",
+      "title": "Invinco / Car Hunt (Germany)",
+      "status": "retained_short_check",
+      "core_key": "mame2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "invds",
+      "title": "Invinco / Deep Scan",
+      "status": "retained_short_check",
+      "core_key": "mame2003_plus",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "invho2",
+      "title": "Invinco / Head On 2 (set 1)",
+      "status": "retained_short_check",
+      "core_key": "mame2003_plus",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "ipminvad",
+      "title": "IPM Invader (M10, set 1)",
+      "status": "retained_short_check",
+      "core_key": "mame2003_plus",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "jackrabt",
+      "title": "Jack Rabbit (set 1)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "jammin",
+      "title": "Jammin' (prototype)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "grdnstrmk",
+      "title": "Jeon Sin - Guardian Storm (Korea)",
+      "status": "retained_short_check",
+      "core_key": "mame2010",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "jin",
+      "title": "Jin",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "joinem",
+      "title": "Joinem",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "jumpkun",
+      "title": "Jump Kun (prototype)",
+      "status": "retained_short_check",
+      "core_key": "mame2003_plus",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "junglekv",
+      "title": "Jungle King (Nuova Videotron bootleg)",
+      "status": "retained_short_check",
+      "core_key": "mame2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "jungler",
+      "title": "Jungler",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "kaitei",
+      "title": "Kaitei Takara Sagashi",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "kamikaze",
+      "title": "Kamikaze",
+      "status": "retained_short_check",
+      "core_key": "mame2003_plus",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "kangaroo",
+      "title": "Kangaroo",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "kaos",
+      "title": "Kaos",
+      "status": "retained_short_check",
+      "core_key": "mame2003_plus",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "kchampvs",
+      "title": "Karate Champ: Player Vs Player (US, set 1)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "dc_karous",
+      "title": "Karous",
+      "status": "unresolved",
+      "core_key": "redream-sa",
+      "cpu_mode": "performance",
+      "settings_files": []
+    },
+    {
+      "id": "ket",
+      "title": "Ketsui: Kizuna Jigoku Tachi (2003/01/01. Master Ver.)",
+      "status": "stock_retained",
+      "core_key": "fbalpha2012",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "kingball",
+      "title": "King & Balloon (US)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "konam80s",
+      "title": "Konami 80's AC Special (GC826 VER. EAA)",
+      "status": "unresolved",
+      "core_key": "mame2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "kong",
+      "title": "Kong (Donkey Kong conversion on Galaxian hardware)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "saturn_kyuukyoku_tiger_ii_jp",
+      "title": "Kyuukyoku Tiger II Plus",
+      "status": "unresolved",
+      "core_key": "yabasanshioro2-sa",
+      "cpu_mode": "performance",
+      "settings_files": []
+    },
+    {
+      "id": "ladykill",
+      "title": "Lady Killer",
+      "status": "retained_short_check",
+      "core_key": "mame2003_plus",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "ladymstr",
+      "title": "Lady Master of Kung Fu (rev 1)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "lagunar",
+      "title": "Laguna Racer",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "saturn_layer_section_jp",
+      "title": "Layer Section (RayForce)",
+      "status": "unresolved",
+      "core_key": "yabasanshioro2-sa",
+      "cpu_mode": "performance",
+      "settings_files": []
+    },
+    {
+      "id": "levers",
+      "title": "Levers",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "clocknch",
+      "title": "Lock'n'Chase (DECO Cassette) (US)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "logger",
+      "title": "Logger (Rev.3)",
+      "status": "retained_short_check",
+      "core_key": "mame2003_plus",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "loverboy",
+      "title": "Lover Boy",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "lupin3",
+      "title": "Lupin III (set 1)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "machomou",
+      "title": "Macho Mouse",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "madalien",
+      "title": "Mad Alien (set 1)",
+      "status": "retained_short_check",
+      "core_key": "mame2003_plus",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "magspot",
+      "title": "Magical Spot",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "magspot2",
+      "title": "Magical Spot II",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "jongbou",
+      "title": "Mahjong Block Jongbou (Japan)",
+      "status": "retained_short_check",
+      "core_key": "mame2010",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "jongbou2",
+      "title": "Mahjong Block Jongbou 2 (Japan)",
+      "status": "retained_short_check",
+      "core_key": "mame2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "mjleague",
+      "title": "Major League",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "cmanhat",
+      "title": "Manhattan (DECO Cassette) (Japan)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "maniach",
+      "title": "Mania Challenge (set 1)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "manybloc",
+      "title": "Many Block",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "mariner",
+      "title": "Mariner",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "matmania",
+      "title": "Mat Mania",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "mazeinv",
+      "title": "Maze Invaders (prototype)",
+      "status": "retained_short_check",
+      "core_key": "mame2003_plus",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "mazinger",
+      "title": "Mazinger Z (World)",
+      "status": "stock_retained",
+      "core_key": "fbneo",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "megazone",
+      "title": "Mega Zone (version L)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "megadon",
+      "title": "Megadon",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "megrescu",
+      "title": "Megumi Rescue",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "merlinmm",
+      "title": "Merlin's Money Maze",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "metafox",
+      "title": "Meta Fox",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "metlfrzr",
+      "title": "Metal Freezer (Japan)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "metlhawk",
+      "title": "Metal Hawk (Rev C)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "mightguy",
+      "title": "Mighty Guy",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "mikie",
+      "title": "Mikie",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "minefld",
+      "title": "Minefield",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "mgolf",
+      "title": "Mini Golf (Atari, prototype)",
+      "status": "retained_short_check",
+      "core_key": "mame2010",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "mspuzzle",
+      "title": "Miss Puzzle",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "m660",
+      "title": "Mission 660 (US)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "misncrft",
+      "title": "Mission Craft (version 2.7)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "performance",
+      "settings_files": [
+        "settings/retroarch/FinalBurn Neo/misncrft.cfg"
+      ]
+    },
+    {
+      "id": "cmissnx",
+      "title": "Mission-X (DECO Cassette) (US)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "monymony",
+      "title": "Money Money (set 1)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "mmagic",
+      "title": "Monkey Magic",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "montecar",
+      "title": "Monte Carlo",
+      "status": "retained_short_check",
+      "core_key": "mame2003_plus",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "moonal2",
+      "title": "Moon Alien Part 2",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "mraker",
+      "title": "Moon Raker",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "mrjong",
+      "title": "Mr. Jong (Japan)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "mrkougar",
+      "title": "Mr. Kougar",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "mrtnt",
+      "title": "Mr. TNT",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "mrsdyna",
+      "title": "Mrs. Dynamite",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "mspactwin",
+      "title": "Ms Pac Man Twin (Argentina, set 1)",
+      "status": "retained_short_check",
+      "core_key": "mame2003_plus",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "20pacgal",
+      "title": "Ms. Pac-Man/Galaga - 20th Anniversary Class of 1981 Reunion (V1.08)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "mmpork",
+      "title": "Muchi Muchi Pork! (Japan, 2007/ 4/17 MASTER VER.)",
+      "status": "unresolved",
+      "core_key": "fbneo2026",
+      "cpu_mode": "performance",
+      "settings_files": [
+        "settings/retroarch/FinalBurn Neo/mmpork.cfg"
+      ]
+    },
+    {
+      "id": "multiped",
+      "title": "Multipede (Centipede/Millipede multigame kit)",
+      "status": "retained_short_check",
+      "core_key": "mame2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "mushisam",
+      "title": "Mushihime-Sama (Japan, 2004/10/12.MASTER VER.)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "performance",
+      "settings_files": [
+        "settings/retroarch/FinalBurn Neo/mushisam.opt"
+      ]
+    },
+    {
+      "id": "futaribl",
+      "title": "Mushihime-Sama Futari Black Label - Another Ver (World, 2009/11/27 INTERNATIONAL BL)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "performance",
+      "settings_files": [
+        "settings/retroarch/FinalBurn Neo/futaribl.cfg",
+        "settings/retroarch/FinalBurn Neo/futaribl.opt"
+      ]
+    },
+    {
+      "id": "futari15",
+      "title": "Mushihime-Sama Futari Ver 1.5 (Japan, 2006/12/8.MASTER VER. 1.54.)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "performance",
+      "settings_files": [
+        "settings/retroarch/FinalBurn Neo/futari15.cfg",
+        "settings/retroarch/FinalBurn Neo/futari15.opt"
+      ]
+    },
+    {
+      "id": "mustache",
+      "title": "Mustache Boy (Japan)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "nsub",
+      "title": "N-Sub (upright)",
+      "status": "unresolved",
+      "core_key": "fbneo2026",
+      "cpu_mode": "performance",
+      "settings_files": [
+        "settings/retroarch/FinalBurn Neo/nsub.cfg"
+      ]
+    },
+    {
+      "id": "navarone",
+      "title": "Navarone",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "cnebula",
+      "title": "Nebula (DECO Cassette) (UK)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "nebulray",
+      "title": "Nebulas Ray (World, NR2)",
+      "status": "unresolved",
+      "core_key": "fbneo2026",
+      "cpu_mode": "performance",
+      "settings_files": [
+        "settings/retroarch/FinalBurn Neo/nebulray.cfg"
+      ]
+    },
+    {
+      "id": "dc_neo_xyx",
+      "title": "Neo XYX",
+      "status": "user_accepted",
+      "core_key": "flycast-tate-sa",
+      "cpu_mode": "inherit",
+      "settings_files": [
+        "settings/flycast/reference-performance.ini",
+        "settings/flycast/game-rotation.ini"
+      ]
+    },
+    {
+      "id": "newfant",
+      "title": "New Fantasia (1995 copyright)",
+      "status": "retained_short_check",
+      "core_key": "mame2003_plus",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "nightmare",
+      "title": "Night Mare (Spain)",
+      "status": "retained_short_check",
+      "core_key": "mame2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "cnightst",
+      "title": "Night Star (DECO Cassette) (US) (set 1)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "noahsark",
+      "title": "Noah's Ark",
+      "status": "retained_short_check",
+      "core_key": "mame2010",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "numcrash",
+      "title": "Number Crash",
+      "status": "retained_short_check",
+      "core_key": "mame2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "ohpaipee",
+      "title": "Oh! Paipee (Japan 890227)",
+      "status": "retained_short_check",
+      "core_key": "mame2010",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "olibochu",
+      "title": "Oli-Boo-Chu (USA)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "omega",
+      "title": "Omega",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "ooparts",
+      "title": "OOPArts (prototype, joystick hack)",
+      "status": "retained_short_check",
+      "core_key": "mame2003_plus",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "coozumou",
+      "title": "Oozumou - The Grand Sumo (DECO Cassette) (Japan)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "orbite",
+      "title": "Orbite (prototype)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "orbitron",
+      "title": "Orbitron",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "ozmawars",
+      "title": "Ozma Wars (set 1)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "ozon1",
+      "title": "Ozon I",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "25pacmano",
+      "title": "Pac-Man - 25th Anniversary Edition (Rev 2.00)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "clubpacm",
+      "title": "Pacman Club / Club Lambada (Argentina)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "pairlove",
+      "title": "Pairs Love",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "panther",
+      "title": "Panther (bootleg?)",
+      "status": "retained_short_check",
+      "core_key": "mame2010",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "paprazzi",
+      "title": "Paparazzi",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "paradise",
+      "title": "Paradise (set 1)",
+      "status": "retained_short_check",
+      "core_key": "mame2003_plus",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "para2dx",
+      "title": "Paradise 2 Deluxe",
+      "status": "retained_short_check",
+      "core_key": "mame2010",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "paradlx",
+      "title": "Paradise Deluxe",
+      "status": "retained_short_check",
+      "core_key": "mame2010",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "pturn",
+      "title": "Parallel Turn",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "prtytime",
+      "title": "Party Time: Gonta the Diver II / Ganbare! Gonta!! 2 (World Release)",
+      "status": "retained_short_check",
+      "core_key": "mame2003_plus",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "perestro",
+      "title": "Perestroika Girls",
+      "status": "retained_short_check",
+      "core_key": "mame2003_plus",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "cppicf",
+      "title": "Peter Pepper's Ice Cream Factory (DECO Cassette) (US) (set 1)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "phelios",
+      "title": "Phelios",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "pickin",
+      "title": "Pickin'",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "pignewt",
+      "title": "Pig Newton (version C)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "performance",
+      "settings_files": [
+        "settings/retroarch/FinalBurn Neo/pignewt.cfg"
+      ]
+    },
+    {
+      "id": "ppking",
+      "title": "Ping-Pong King",
+      "status": "unresolved",
+      "core_key": "mame2010",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "pinkswts",
+      "title": "Pink Sweets: Ibara Sorekara (Japan, 2006/04/06 MASTER VER....)",
+      "status": "unresolved",
+      "core_key": "fbneo2026",
+      "cpu_mode": "performance",
+      "settings_files": [
+        "settings/retroarch/FinalBurn Neo/pinkswts.cfg"
+      ]
+    },
+    {
+      "id": "pballoon",
+      "title": "Pioneer Balloon",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "piratesh",
+      "title": "Pirate Ship (ver UAA)",
+      "status": "unresolved",
+      "core_key": "mame2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "pisces",
+      "title": "Pisces",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "pitnrun",
+      "title": "Pit & Run - F-1 Race (rev 1)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "pprobe",
+      "title": "Planet Probe (prototype?)",
+      "status": "retained_short_check",
+      "core_key": "mame2003_plus",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "plgirls",
+      "title": "Play Girls",
+      "status": "retained_short_check",
+      "core_key": "mame2003_plus",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "plgirls2",
+      "title": "Play Girls 2 (Europe)",
+      "status": "retained_short_check",
+      "core_key": "mame2003_plus",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "polynetw",
+      "title": "Poly-Net Warriors (ver JAA)",
+      "status": "unresolved",
+      "core_key": "mame2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "plygonet",
+      "title": "Polygonet Commanders (ver UAA)",
+      "status": "unresolved",
+      "core_key": "mame2003_plus",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "pooyan",
+      "title": "Pooyan",
+      "status": "retained_short_check",
+      "core_key": "fbneo",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "popflame",
+      "title": "Pop Flamer (protected)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "popper",
+      "title": "Popper",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "porky",
+      "title": "Porky",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "tryout",
+      "title": "Pro Baseball Skill Tryout (Japan)",
+      "status": "retained_short_check",
+      "core_key": "mame2003_plus",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "cprobowl",
+      "title": "Pro Bowling (DECO Cassette) (US)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "cpsoccer",
+      "title": "Pro Soccer (DECO Cassette) (US)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "cptennis",
+      "title": "Pro Tennis (DECO Cassette) (US)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "psyvaria",
+      "title": "Psyvariar -Medium Unit- (V2.02O 2000/02/22 13:00)",
+      "status": "unresolved",
+      "core_key": "mame2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "psyvarrv",
+      "title": "Psyvariar -Revision- (V2.04J 2000/08/11 22:00)",
+      "status": "unresolved",
+      "core_key": "mame2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "dc_psyvariar_2",
+      "title": "Psyvariar 2",
+      "status": "user_accepted",
+      "core_key": "flycast-tate-sa",
+      "cpu_mode": "inherit",
+      "settings_files": [
+        "settings/flycast/reference-performance.ini",
+        "settings/flycast/game-rotation.ini"
+      ]
+    },
+    {
+      "id": "puzlclub",
+      "title": "Puzzle Club (Japan prototype)",
+      "status": "retained_short_check",
+      "core_key": "mame2003_plus",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "qix",
+      "title": "Qix (Rev 2)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "quarterb",
+      "title": "Quarterback (rev 5)",
+      "status": "unresolved",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "quasar",
+      "title": "Quasar (set 1)",
+      "status": "retained_short_check",
+      "core_key": "mame2010",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "quester",
+      "title": "Quester (Japan)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "qwak",
+      "title": "Qwak (prototype)",
+      "status": "retained_short_check",
+      "core_key": "mame2003_plus",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "r2dtank",
+      "title": "R2D Tank",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "radarzon",
+      "title": "Radar Zone",
+      "status": "retained_short_check",
+      "core_key": "mame2003_plus",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "dc_radirgy",
+      "title": "Radirgy",
+      "status": "unresolved",
+      "core_key": "redream-sa",
+      "cpu_mode": "performance",
+      "settings_files": []
+    },
+    {
+      "id": "rdft",
+      "title": "Raiden Fighters (Germany)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "performance",
+      "settings_files": [
+        "settings/retroarch/FinalBurn Neo/rdft.cfg"
+      ]
+    },
+    {
+      "id": "rdft2",
+      "title": "Raiden Fighters 2 - Operation Hell Dive (Germany)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "performance",
+      "settings_files": [
+        "settings/retroarch/FinalBurn Neo/rdft2.cfg"
+      ]
+    },
+    {
+      "id": "rfjet",
+      "title": "Raiden Fighters Jet (Germany)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "performance",
+      "settings_files": [
+        "settings/retroarch/FinalBurn Neo/rfjet.cfg"
+      ]
+    },
+    {
+      "id": "raiden2",
+      "title": "Raiden II (US, set 1)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "r2dx_v33",
+      "title": "Raiden II New / Raiden DX (newer V33 PCB) (Raiden DX EEPROM)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "raiders",
+      "title": "Raiders",
+      "status": "retained_short_check",
+      "core_key": "mame2010",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "rallyxeg",
+      "title": "Rally-X (Video Game bootleg)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "razmataz",
+      "title": "Razzmatazz",
+      "status": "retained_short_check",
+      "core_key": "mame2010",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "reaktor",
+      "title": "Reaktor (Track & Field conversion)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "redalert",
+      "title": "Red Alert",
+      "status": "retained_short_check",
+      "core_key": "mame2003_plus",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "redclash",
+      "title": "Red Clash",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "redrobin",
+      "title": "Red Robin",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "rescue",
+      "title": "Rescue",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "revngr84",
+      "title": "Revenger '84 (newer)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "ridleofp",
+      "title": "Riddle of Pythagoras (Japan)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "ringfgt",
+      "title": "Ring Fighter (rev 1)",
+      "status": "retained_short_check",
+      "core_key": "mame2003_plus",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "rockduck",
+      "title": "Rock Duck (prototype?)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "rockn3",
+      "title": "Rock'n 3 (Japan)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "rockn4",
+      "title": "Rock'n 4 (Japan, prototype)",
+      "status": "retained_short_check",
+      "core_key": "mame2003_plus",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "rollingc",
+      "title": "Rolling Crash / Moon Base",
+      "status": "retained_short_check",
+      "core_key": "mame2003_plus",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "clapapa",
+      "title": "Rootin' Tootin' / La-Pa-Pa (DECO Cassette) (US)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "rotaryf",
+      "title": "Rotary Fighter",
+      "status": "retained_short_check",
+      "core_key": "mame2003_plus",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "route16",
+      "title": "Route 16 (Sun Electronics, set 1)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "rumba",
+      "title": "Rumba Lumber (rev 1)",
+      "status": "unresolved",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "runaways",
+      "title": "Runaway (Sun Electronics, Japan)",
+      "status": "retained_short_check",
+      "core_key": "mame2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "srdmissn",
+      "title": "S.R.D. Mission",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "safarir",
+      "title": "Safari Rally (World)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "samurai",
+      "title": "Samurai (World)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "samuraia",
+      "title": "Samurai Aces (World)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "sasuke",
+      "title": "Sasuke vs. Commander (set 1)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "satansat",
+      "title": "Satan of Saturn (set 1)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "saturnzi",
+      "title": "Saturn",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "satsf3d",
+      "title": "Saturn: Space Fighter 3D",
+      "status": "retained_short_check",
+      "core_key": "mame2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "scorpion",
+      "title": "Scorpion (set 1)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "sspirits",
+      "title": "Scramble Spirits (World, Floppy Based)",
+      "status": "unresolved",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "scregg",
+      "title": "Scrambled Egg",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "cscrtry",
+      "title": "Scrum Try (DECO Cassette) (US) (set 1)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "sengekis",
+      "title": "Sengeki Striker (Asia)",
+      "status": "unresolved",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "nomnlnd",
+      "title": "Sengoku no Jieitai",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "highsplt",
+      "title": "SF-HiSplitter (set 1)",
+      "status": "retained_short_check",
+      "core_key": "mame2003_plus",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "shienryu",
+      "title": "Shienryu (JUET 961226 V1.000)",
+      "status": "unresolved",
+      "core_key": "mame2003_plus",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "saturn_shienryuu_jp",
+      "title": "Shienryuu",
+      "status": "unresolved",
+      "core_key": "yabasanshioro2-sa",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "shikigam",
+      "title": "Shikigami no Shiro (V2.03J 2001/08/07 18:11)",
+      "status": "unresolved",
+      "core_key": "mame2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "dc_shikigami_2",
+      "title": "Shikigami no Shiro II",
+      "status": "unresolved",
+      "core_key": "redream-sa",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "shootbul",
+      "title": "Shoot the Bull",
+      "status": "retained_short_check",
+      "core_key": "mame2003_plus",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "shtrider",
+      "title": "Shot Rider",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "shuffle",
+      "title": "Shuffleboard",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "shuttlei",
+      "title": "Shuttle Invader",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "cskater",
+      "title": "Skater (DECO Cassette) (Japan)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "saturn_skull_fang_jp",
+      "title": "Skull Fang - Kuuga Gaiden",
+      "status": "unresolved",
+      "core_key": "yabasanshioro2-sa",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "skyarmy",
+      "title": "Sky Army",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "skybase",
+      "title": "Sky Base",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "skybump",
+      "title": "Sky Bumper",
+      "status": "retained_short_check",
+      "core_key": "mame2003_plus",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "skychut",
+      "title": "Sky Chuter",
+      "status": "retained_short_check",
+      "core_key": "mame2003_plus",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "skyfox",
+      "title": "Sky Fox",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "skylancr",
+      "title": "Sky Lancer",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "skylove",
+      "title": "Sky Love",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "slither",
+      "title": "Slither (set 1)",
+      "status": "unresolved",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "saturn_sonic_wings_special_jp",
+      "title": "Sonic Wings Special",
+      "status": "unresolved",
+      "core_key": "yabasanshioro2-sa",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "sos",
+      "title": "SOS",
+      "status": "retained_short_check",
+      "core_key": "mame2003_plus",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "sspaceat",
+      "title": "Space Attack (upright set 1)",
+      "status": "retained_short_check",
+      "core_key": "mame2003_plus",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "sspacaho",
+      "title": "Space Attack / Head On",
+      "status": "retained_short_check",
+      "core_key": "mame2003_plus",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "sbhoei",
+      "title": "Space Battle (Hoei, set 1)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "spacbeam",
+      "title": "Space Beam",
+      "status": "retained_short_check",
+      "core_key": "mame2003_plus",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "sbomber",
+      "title": "Space Bomber (ver. B)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "sbuggera",
+      "title": "Space Bugger (set 2)",
+      "status": "retained_short_check",
+      "core_key": "mame2010",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "schaser",
+      "title": "Space Chaser (set 1)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "spacecr",
+      "title": "Space Cruiser",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "scyclone",
+      "title": "Space Cyclone (Japan)",
+      "status": "retained_short_check",
+      "core_key": "mame2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "sdungeon",
+      "title": "Space Dungeon",
+      "status": "user_accepted",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": [
+        "settings/retroarch/remaps/FinalBurn Neo/sdungeon.rmp"
+      ]
+    },
+    {
+      "id": "spacefev",
+      "title": "Space Fever (new version)",
+      "status": "unresolved",
+      "core_key": "mame2003_plus",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "spfghmk2",
+      "title": "Space Fighter Mark II (set 1)",
+      "status": "retained_short_check",
+      "core_key": "mame2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "spcforce",
+      "title": "Space Force (set 1)",
+      "status": "retained_short_check",
+      "core_key": "mame2003_plus",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "spacefrt",
+      "title": "Space Fortress (CVS)",
+      "status": "retained_short_check",
+      "core_key": "mame2003_plus",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "spaceg",
+      "title": "Space Guerrilla",
+      "status": "retained_short_check",
+      "core_key": "mame2010",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "spaceint",
+      "title": "Space Intruder",
+      "status": "retained_short_check",
+      "core_key": "mame2003_plus",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "spcinv95",
+      "title": "Space Invaders '95: The Attack Of Lunar Loonies (Ver 2.5O 1995/06/14)",
+      "status": "user_accepted",
+      "core_key": "fbneo2026",
+      "cpu_mode": "performance",
+      "settings_files": [
+        "settings/retroarch/FinalBurn Neo/spcinv95.cfg"
+      ]
+    },
+    {
+      "id": "invqix",
+      "title": "Space Invaders / Qix Silver Anniversary Edition (Ver. 2.03)",
+      "status": "unresolved",
+      "core_key": "mame2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "sianniv",
+      "title": "Space Invaders Anniversary (V2.02J 2003/09/12 20:00)",
+      "status": "unresolved",
+      "core_key": "mame2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "invad2ct",
+      "title": "Space Invaders II (Midway, cocktail)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "invmulti",
+      "title": "Space Invaders Multigame (M8.03D)",
+      "status": "retained_short_check",
+      "core_key": "mame2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "spcking2",
+      "title": "Space King 2",
+      "status": "retained_short_check",
+      "core_key": "mame2003_plus",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "spacelnc",
+      "title": "Space Launcher",
+      "status": "retained_short_check",
+      "core_key": "mame2003_plus",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "smiconk",
+      "title": "Space Micon Kit",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "panic",
+      "title": "Space Panic (version E)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "spcpostn",
+      "title": "Space Position (Japan)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "sstrangr",
+      "title": "Space Stranger",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "spacetrk",
+      "title": "Space Trek (upright)",
+      "status": "retained_short_check",
+      "core_key": "mame2003_plus",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "spcewarl",
+      "title": "Space War (Leijac Corporation)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "speakres",
+      "title": "Speak & Rescue",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "spcfrcii",
+      "title": "Special Forces II",
+      "status": "retained_short_check",
+      "core_key": "mame2003_plus",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "spdcoin",
+      "title": "Speed Coin (prototype)",
+      "status": "retained_short_check",
+      "core_key": "mame2003_plus",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "sflush",
+      "title": "Straight Flush",
+      "status": "retained_short_check",
+      "core_key": "mame2003_plus",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "stratab",
+      "title": "Strata Bowling (v3)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "streakng",
+      "title": "Streaking (set 1)",
+      "status": "retained_short_check",
+      "core_key": "mame2003_plus",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "strtheat",
+      "title": "Street Heat (set 1, newer?)",
+      "status": "retained_short_check",
+      "core_key": "mame2003_plus",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "sbowling",
+      "title": "Strike Bowling",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "stg",
+      "title": "Strike Gunner S.T.G",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "s1945",
+      "title": "Strikers 1945 (World)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "s1945ii",
+      "title": "Strikers 1945 II",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "s1945iii",
+      "title": "Strikers 1945 III (World) / Strikers 1999 (Japan)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "stuntair",
+      "title": "Stunt Air",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "sub",
+      "title": "Submarine (Sigma)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "sundance",
+      "title": "Sundance",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "superabc",
+      "title": "Super ABC (Pac-Man multigame kit, Sep. 03 1999)",
+      "status": "retained_short_check",
+      "core_key": "mame2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "csuperas",
+      "title": "Super Astro Fighter (DECO Cassette) (US)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "sbdk",
+      "title": "Super Bike (DK conversion)",
+      "status": "retained_short_check",
+      "core_key": "mame2003_plus",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "superbug",
+      "title": "Super Bug",
+      "status": "retained_short_check",
+      "core_key": "mame2003_plus",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "sdtennis",
+      "title": "Super Doubles Tennis",
+      "status": "retained_short_check",
+      "core_key": "mame2003_plus",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "csdtenis",
+      "title": "Super Doubles Tennis (DECO Cassette) (Japan)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "sfkick",
+      "title": "Super Free Kick (set 1)",
+      "status": "retained_short_check",
+      "core_key": "mame2010",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "supmodel",
+      "title": "Super Model",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "suprridr",
+      "title": "Super Rider",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "ssrj",
+      "title": "Super Speed Race Junior (Japan)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "supertnk",
+      "title": "Super Tank",
+      "status": "retained_short_check",
+      "core_key": "mame2003_plus",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "sxevious",
+      "title": "Super Xevious",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "survival",
+      "title": "Survival",
+      "status": "retained_short_check",
+      "core_key": "mame2003_plus",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "ssingles",
+      "title": "Swinging Singles (US)",
+      "status": "retained_short_check",
+      "core_key": "mame2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "tail2nos",
+      "title": "Tail to Nose - Great Championship / Super Formula",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "talbot",
+      "title": "Talbot",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "tangramq",
+      "title": "Tangram Q",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "tankbust",
+      "title": "Tank Busters",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "taxidriv",
+      "title": "Taxi Driver",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "tenkomor",
+      "title": "Tenkomori Shooting (World, TKM2/VER.A1)",
+      "status": "unresolved",
+      "core_key": "mame2010",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "protennb",
+      "title": "Tennis (bootleg of Pro Tennis)",
+      "status": "retained_short_check",
+      "core_key": "mame2010",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "cterrani",
+      "title": "Terranean (DECO Cassette) (US)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "alphaxz",
+      "title": "The Alphax Z (Japan)",
+      "status": "retained_short_check",
+      "core_key": "fbneo",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "mrflea",
+      "title": "The Amazing Adventures of Mr. F. Lea",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "berenstn",
+      "title": "The Berenstain Bears in Bigpaw's Cave",
+      "status": "retained_short_check",
+      "core_key": "mame2010",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "elecyoyo",
+      "title": "The Electric Yo-Yo (rev 1)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "thehand",
+      "title": "The Hand",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "tinv2650",
+      "title": "The Invaders",
+      "status": "retained_short_check",
+      "core_key": "mame2003_plus",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "percuss",
+      "title": "The Percussor",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "thepit",
+      "title": "The Pit",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "thunderl",
+      "title": "Thunder & Lightning (set 1)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "tattack",
+      "title": "Time Attacker",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "tokisens",
+      "title": "Toki no Senshi - Chrono Soldier (MC-8123, 317-0040)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "tokio",
+      "title": "Tokio / Scramble Formation (newer)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "tomahawk",
+      "title": "Tomahawk 777 (rev 5)",
+      "status": "retained_short_check",
+      "core_key": "mame2003_plus",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "toprollr",
+      "title": "Top Roller",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "toratora",
+      "title": "Tora Tora (prototype?)",
+      "status": "retained_short_check",
+      "core_key": "mame2003_plus",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "ctornado",
+      "title": "Tornado (DECO Cassette) (US)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "torus",
+      "title": "Torus",
+      "status": "retained_short_check",
+      "core_key": "mame2003_plus",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "toucheme",
+      "title": "Touche Me (set 1)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "arkatour",
+      "title": "Tournament Arkanoid (US, older)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "cprogolf",
+      "title": "Tournament Pro Golf (DECO Cassette) (US)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "tranqgun",
+      "title": "Tranquillizer Gun",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "travrusa",
+      "title": "Traverse USA / Zippy Race",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "ctisland",
+      "title": "Treasure Island (DECO Cassette) (US) (set 1)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "tripool",
+      "title": "Tri-Pool: 3-In-One (Casino Tech)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "dc_exelica",
+      "title": "Triggerheart Exelica",
+      "status": "unresolved",
+      "core_key": "redream-sa",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "dc_trizeal",
+      "title": "Trizeal",
+      "status": "unresolved",
+      "core_key": "redream-sa",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "tugboat",
+      "title": "Tugboat",
+      "status": "retained_short_check",
+      "core_key": "mame2003_plus",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "tunhunt",
+      "title": "Tunnel Hunt",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "twincobr",
+      "title": "Twin Cobra (World)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "tcobra2",
+      "title": "Twin Cobra II (Ver 2.1O 1995/11/30)",
+      "status": "unresolved",
+      "core_key": "fbneo2026",
+      "cpu_mode": "performance",
+      "settings_files": [
+        "settings/retroarch/FinalBurn Neo/tcobra2.cfg"
+      ]
+    },
+    {
+      "id": "bs_twinbee",
+      "title": "TwinBee (Bubble System)",
+      "status": "unresolved",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "unclepoo",
+      "title": "Uncle Poo",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "dc_under_defeat",
+      "title": "Under Defeat",
+      "status": "user_accepted",
+      "core_key": "flycast-tate-sa",
+      "cpu_mode": "inherit",
+      "settings_files": [
+        "settings/flycast/reference-performance.ini",
+        "settings/flycast/game-rotation.ini"
+      ]
+    },
+    {
+      "id": "vampire",
+      "title": "Vampire (prototype?)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "vanvan",
+      "title": "Van-Van Car",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "vmetal",
+      "title": "Varia Metal",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "vasara",
+      "title": "Vasara",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "vastar",
+      "title": "Vastar (set 1)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "victoryc",
+      "title": "Victory (Comsoft)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "videight",
+      "title": "Video Eight",
+      "status": "retained_short_check",
+      "core_key": "mame2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "8ball",
+      "title": "Video Eight Ball",
+      "status": "retained_short_check",
+      "core_key": "mame2003_plus",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "hustler",
+      "title": "Video Hustler",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "vimana",
+      "title": "Vimana (World, rev A)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "viprp1",
+      "title": "Viper Phase 1 (New Version, World)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "volfied",
+      "title": "Volfied (World, rev 1)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "vortex",
+      "title": "Vortex",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "hotsmash",
+      "title": "Vs. Hot Smash",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "wallst",
+      "title": "Wall Street",
+      "status": "retained_short_check",
+      "core_key": "mame2003_plus",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "wanted",
+      "title": "Wanted",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "wantsega",
+      "title": "Wanted (Sega)",
+      "status": "retained_short_check",
+      "core_key": "mame2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "warofbug",
+      "title": "War of the Bugs or Monsterous Manouvers in a Mushroom Maze",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "warpwarp",
+      "title": "Warp & Warp",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "warp1",
+      "title": "Warp-1 (Japan)",
+      "status": "retained_short_check",
+      "core_key": "mame2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "wmatch",
+      "title": "Water Match (315-5064)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "wiggie",
+      "title": "Wiggie Waggie",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "wivernwg",
+      "title": "Wivern Wings",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "performance",
+      "settings_files": [
+        "settings/retroarch/FinalBurn Neo/wivernwg.cfg"
+      ]
+    },
+    {
+      "id": "wndrplnt",
+      "title": "Wonder Planet (Japan)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "wtennis",
+      "title": "World Tennis",
+      "status": "retained_short_check",
+      "core_key": "mame2003_plus",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "x2222",
+      "title": "X2222 (final debug?)",
+      "status": "unresolved",
+      "core_key": "fbneo2026",
+      "cpu_mode": "performance",
+      "settings_files": [
+        "settings/retroarch/FinalBurn Neo/x2222.cfg"
+      ]
+    },
+    {
+      "id": "xiistag",
+      "title": "XII Stag (V2.01J 2002/6/26 22:27)",
+      "status": "unresolved",
+      "core_key": "mame2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "yamato",
+      "title": "Yamato (set 1)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "yosakdon",
+      "title": "Yosaku to Donbei (set 1)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "zerohour",
+      "title": "Zero Hour (set 1)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "czeroize",
+      "title": "Zeroize (DECO Cassette) (US)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "zigzagb",
+      "title": "Zig Zag (bootleg Dig Dug conversion on Galaxian hardware, set 1)",
+      "status": "retained_short_check",
+      "core_key": "fbneo2026",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    },
+    {
+      "id": "zipzap",
+      "title": "Zip & Zap (Explicit)",
+      "status": "retained_short_check",
+      "core_key": "mame2010",
+      "cpu_mode": "inherit",
+      "settings_files": []
+    }
+  ]
+}

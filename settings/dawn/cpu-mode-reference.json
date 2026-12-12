@@ -1,0 +1,28 @@
+{
+  "warning": "Per-game and global numeric codes differ. Prefer Dawn UI labels.",
+  "per_game": {
+    "inherit": 0,
+    "power_save": 1,
+    "balanced": 2,
+    "performance": 3
+  },
+  "global": {
+    "power_save": 0,
+    "balanced": 1,
+    "performance": 2
+  },
+  "requested_khz": {
+    "power_save": [
+      1008000,
+      1200000
+    ],
+    "balanced": [
+      1200000,
+      1800000
+    ],
+    "performance": [
+      1800000,
+      1800000
+    ]
+  }
+}
