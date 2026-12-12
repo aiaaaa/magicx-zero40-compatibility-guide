@@ -217,8 +217,6 @@ A large GPU-resident task, fewer render/copy transitions, or a better CPU blitte
 
 Use the [issue templates](.github/ISSUE_TEMPLATE/compatibility.yml) to report a working title, regression or better configuration. Read [CONTRIBUTING.md](CONTRIBUTING.md) for evidence and credit guidelines.
 
-Suggested repository name, description, topics and manual GitHub setup steps are in [GITHUB-SETUP.md](GITHUB-SETUP.md). The files are prepared locally for review; no repository or pull request has been created.
-
 
 ## Other Starting Documents
 
