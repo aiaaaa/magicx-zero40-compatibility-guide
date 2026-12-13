@@ -8,13 +8,13 @@ This is neither a completionist list nor a promise of perfect emulation. This gu
 
 If you know another title that works, or have better settings for one listed here, please open an issue. Include the emulator version, settings and the scene tested. Contributors will be credited for findings incorporated into the guide.
 
-Only original documentation, settings and small maintenance tools are included. There are no game files, BIOS files, APKs, artwork, artwork locations, save states, personal saves or game-download instructions. Project links below are credits, not a bundled media collection.
+Only original documentation, settings and small maintenance tools are included. There are no game files, BIOS files, APKs, artwork, artwork locations, save states, personal saves or game-download instructions. Project links below are credits, not a bundled media collection. This guide explains display geometry without distributing images or pointing to individual artwork.
 
 ## Projects that made this possible
 
-- **[anthonycaccese's MagicX Zero 40 RetroArch overlays](https://github.com/anthonycaccese/magicx-zero-40-retroarch-overlays)** — the community work behind the vertical arcade overlay/marquee approach. This guide explains display geometry without distributing images or pointing to individual artwork.
+- **[anthonycaccese's MagicX Zero 40 RetroArch overlays](https://github.com/anthonycaccese/magicx-zero-40-retroarch-overlays)** — the community work behind the vertical arcade overlay/marquee approach. 
 - **[wjhrdy's Downwell gamepad patch](https://github.com/wjhrdy/downwell-gamepad-patch)** — the foundation for physical controls in Downwell. Our additional changes suppress unwanted Up/Down actions.
-- **[Spelunkomp by tmcleroy](https://github.com/tmcleroy/spelunkomp)** — native recompilations of supported Cave CV1000, Cave 68000 and IGS PGM games. Its game code is translated ahead of time; describing the whole project simply as dynamic recompilation would be misleading. Our Zero40 experiments are documented below and do not establish a full-speed solution.
+- **[Spelunkomp by tmcleroy](https://github.com/tmcleroy/spelunkomp)** — native recompilations of supported Cave CV1000, Cave 68000 and IGS PGM games. Its game code is translated ahead of time; describing the whole project simply as dynamic recompilation would be misleading. Our Zero40 experiments are documented below and do not establish a full-speed solution yet, but if you know more please reach out, I consider this a potential avenue with enough customization to the zero40 hardware.
 - **[Libretro / RetroArch](https://www.retroarch.com/), [FinalBurn Neo](https://github.com/finalburnneo/FBNeo), [MAME](https://www.mamedev.org/) and [Flycast](https://github.com/flyinghead/flycast)** — the emulator projects doing the underlying work.
 
 ## Working games
