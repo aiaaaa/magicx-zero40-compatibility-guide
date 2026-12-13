@@ -61,7 +61,7 @@ These used Flycast 2.4 with game-specific rotation and, for the finished layout,
 **IGS PGM**
 
 - DoDonPachi II: Bee Storm
-- DoDonPachi Dai-Ou-Jou Tamashi
+- DoDonPachi Dai-Ou-Jou
 - Ketsui
 - Espgaluda
 
