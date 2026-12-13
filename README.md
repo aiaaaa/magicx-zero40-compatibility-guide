@@ -60,7 +60,7 @@ These used Flycast 2.4 with game-specific rotation and, for the finished layout,
 - Mushihimesama Futari 1.5
 - Mushihimesama Futari Black Label
 - Espgaluda II
-- DoDonPachi Dai-Fukkatsu 1.5
+- DoDonPachi Dai-Fukkatsu 1.5 (slowdown on bombs and some bosses)
 
 **IGS PGM**
 
