@@ -54,18 +54,15 @@ These used Flycast 2.4 with game-specific rotation and, for the finished layout,
 - Air Gallet — Banpresto/Banpresto-era hardware using the Cave driver family; not a Cave-developed game.
 - Mazinger Z — likewise grouped by the emulation hardware family, not developer.
 
-**Cave CV1000**
+**Cave CV1000** (all Cave 1000 games have slowdown)
 
-- Mushihimesama
-- Mushihimesama Futari 1.5
-- Mushihimesama Futari Black Label
-- Espgaluda II
+- Mushihimesama (least slowdown)
 - DoDonPachi Dai-Fukkatsu 1.5 (slowdown on bombs and some bosses)
 
 **IGS PGM**
 
 - DoDonPachi II: Bee Storm
-- DoDonPachi Dai-Ou-Jou
+- DoDonPachi Dai-Ou-Jou Tamashi
 - Ketsui
 - Espgaluda
 
@@ -136,10 +133,13 @@ No Saturn title was confirmed for the working list. These are the attempted titl
 ### Cave CV1000
 
 - Muchi Muchi Pork!
+- Espgaluda II
+- Mushihimesama Futari 1.5
+- Mushihimesama Futari Black Label
 - Ibara
 - Ibara Kuro Black Label
 - Pink Sweets
-- DoDonPachi Dai-Fukkatsu Black Label
+- DoDonPachi Dai-Fukkatsu Black Label (too much slowdown)
 
 ### Taito F3
 
