@@ -56,8 +56,7 @@ These used Flycast 2.4 with game-specific rotation and, for the finished layout,
 
 **Cave CV1000** (all Cave 1000 games have slowdown)
 
-- Mushihimesama (least slowdown)
-- DoDonPachi Dai-Fukkatsu 1.5 (slowdown on bombs and some bosses)
+- Mushihimesama (least slowdown on system, enjoyable)
 
 **IGS PGM**
 
@@ -140,6 +139,7 @@ No Saturn title was confirmed for the working list. These are the attempted titl
 - Ibara Kuro Black Label
 - Pink Sweets
 - DoDonPachi Dai-Fukkatsu Black Label (too much slowdown)
+- DoDonPachi Dai-Fukkatsu 1.5 (slowdown on bombs and some bosses)
 
 ### Taito F3
 
