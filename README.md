@@ -41,6 +41,7 @@ These used Flycast 2.4 with game-specific rotation and, for the finished layout,
 ### Sega Saturn
 
 - Kyukyoku Tiger II Plus (minor slowdown)
+- Sonic Wings (minor slowdown)
 
 ### Sharp X68000
 
