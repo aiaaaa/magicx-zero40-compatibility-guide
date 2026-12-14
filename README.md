@@ -4,7 +4,7 @@ A practical guide to getting more demanding TATE games running on the MagicX Zer
 
 This is a settings guide, not a ready-made device image. You bring your own games and apply the settings that fit your setup. The aim is to save a lot of manual trial and error, while explaining the occasional compromise needed on this small handheld.
 
-This is neither a completionist list nor a promise of perfect emulation. This guide generally kept games that reached their expected system frame rate, or stayed close enough in the scenes we played. Some games were approved through hands-on play; others passed only short startup/gameplay checks. **“Working” does not mean every stage has been tested.** Original arcade slowdown, skipped frames and emulator performance are different things; see [how we judge results](docs/testing.md).
+This is neither a completionist list nor a promise of perfect emulation. This guide generally kept games that reached their expected system frame rate, or stayed close enough in the scenes we played. Some games were approved through hands-on play; others passed only short startup/gameplay checks. **“Working” does not mean every stage has been tested.** Original arcade slowdown, skipped frames and emulator performance are different things.
 
 If you know another title that works, or have better settings for one listed here, please open an issue. Include the emulator version, settings and the scene tested. Contributors will be credited for findings incorporated into the guide.
 
