@@ -19,7 +19,8 @@ Only original documentation, settings and small maintenance tools are included. 
 
 ## Working games
 
-These are the working highlights from our setup, with the exceptions noted below. Exact routes matter: a working arcade version does not establish that its console port works, or vice versa.
+These are the working highlights from our setup, with the exceptions noted below. 
+Exact routes matter (a working arcade version does not establish that its console port works, or vice versa)
 
 ### Android APK
 
