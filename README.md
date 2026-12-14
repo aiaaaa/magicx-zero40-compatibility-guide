@@ -35,6 +35,7 @@ These are the working highlights from our setup, with the exceptions noted below
 - Neo XYX
 - Psyvariar 2 — generally 60 FPS with small slowdowns
 - Under Defeat
+- Ghost blade - some frame skipping but enjoyable
 
 These used Flycast 2.4 with game-specific rotation and, for the finished layout, a custom Android presentation layer. Battle Crust also needs its own locally created startup checkpoint for our boot-and-go setup. See the [Dreamcast instructions](docs/games/dreamcast.md); stock Flycast plus an INI file alone does not reproduce every presentation change.
 
