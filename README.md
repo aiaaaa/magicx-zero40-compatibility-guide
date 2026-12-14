@@ -38,6 +38,10 @@ These are the working highlights from our setup, with the exceptions noted below
 
 These used Flycast 2.4 with game-specific rotation and, for the finished layout, a custom Android presentation layer. Battle Crust also needs its own locally created startup checkpoint for our boot-and-go setup. See the [Dreamcast instructions](docs/games/dreamcast.md); stock Flycast plus an INI file alone does not reproduce every presentation change.
 
+### Sega Saturn
+
+- Kyukyoku Tiger II Plus (minor slowdown)
+
 ### Sharp X68000
 
 - Cho Ren Sha 68K
