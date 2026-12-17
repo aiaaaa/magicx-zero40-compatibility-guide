@@ -4,12 +4,12 @@ This repository contains documentation and settings, not a deployable copy of th
 
 ## Publication and content boundaries
 
-- Prepare changes locally. The owner creates the GitHub repository and submits any pull requests manually. Never create a repository, publish a branch or submit a PR on their behalf from this task.
+- Prepare and review the documentation before publishing. When the owner requests browser edits, use the repaired regular macOS Chrome connection and verify the session is `aiaaaa` before remote writes. Do not use local Git to publish. Never submit a PR, including a draft; the owner handles final PR submission.
 - Include only original prose, factual compatibility/settings tables and original maintenance tools. No ROMs, BIOS, game APKs, emulator APKs, save states, personal saves, artwork, asset locations or instructions for acquiring game data.
 - Do not copy raw deployment folders, logs or catalogues. They can contain source URLs, account information, device identifiers, personal paths, artwork references and ROM-derived generated code. Generate public data from an explicit field allowlist.
 - Keep the owner's working/unresolved lists in README. Put the full additions/OMIT tables in their own documents. Keep personal home icons, font choices and publisher/system collections out of this project.
 - Avoid permanent claims such as “cannot work.” Preserve version, route, issue type and evidence scope. A retained stock game, short check, user acceptance and unresolved trial are different evidence levels.
-- Do not infer promotions from hearts. Downwell is explicitly owner-reported working while still in OMIT. EspgaludaII and Space Dungeon have later approval; old probe failures must not override it. All six Saturn trials remain unapproved.
+- Do not infer promotions from hearts. Use the latest owner corrections: Downwell and Ghost Blade were accepted; two Saturn routes were accepted with minor slowdown. CV1000 slowdown cautions supersede older optimistic checks. The current SLOW list has 42 entries, with three additional CV1000 cautions kept separate. Never restore the retired OMIT/ToFIX arrangement from an old snapshot.
 
 ## Read, back up, then merge
 
@@ -36,13 +36,13 @@ These describe custom changes; no compiled or decompiled Dawn code is shipped.
 
 At the beginning of both list adapters' marker-change handlers, detect the Favorites collection and consume the X action before mutation. Guard deletion there as well. Do not block Y/settings or ordinary launch/navigation. Handle both keyboard/controller and click paths consistently.
 
-Five states:0 Unmarked,1 red Favorite,2 green,3 yellow,4 purple. Green/Yellow were used for Ready/Fix during review; purple is an extra marker, not an automatic deletion instruction. Only state1 enters Favorites. Changing a marker must never move or delete a game automatically. Use a small row/payload refresh so an icon change does not recycle mismatched preview content.
+Ordinary marker cycle:0 Unmarked,1 red,2 green,3 yellow,4 purple,5 blue. Brown6 is locked for SLOW and excluded from that cycle. Favorites includes green2 first, then red1, alphabetically within each group; other markers are excluded. Preserve that ordering in both list adapters, including after ordinary sort functions run. Changing a marker must never move or delete a game automatically. Use a small row/payload refresh so an icon change does not recycle mismatched preview content.
 
 Synchronize pending records before an intentional restart. A journal can record old/new marker state for recovery, but it remains private. Recover only demonstrable accidental changes; never replace a whole favorites list from an old backup.
 
 ### Long-list navigation and previews
 
-Maintain one authoritative selected index. Separate logical selection changes from animation/focus changes. Allow the RecyclerView superclass to lay out/find off-screen rows before filtering unwanted non-row focus targets; blocking focus too early previously trapped navigation within visible rows. Test bottom-of-viewport movement, Up, wraparound, rapid scrolling and return from a game. Do not add an unconditional half-page jump.
+Maintain one authoritative selected index. Separate logical selection changes from animation/focus changes. Allow the RecyclerView superclass to lay out/find off-screen rows before filtering unwanted non-row focus targets; blocking focus too early previously trapped navigation within visible rows. Test bottom-of-viewport movement, Up, wraparound, rapid scrolling and return from a game. Shoulder paging uses seven entries, clamped to the ends, with selection and scroll targeting the same row. Its final manual paging check remains pending. The search icon shares the configured controller search action.
 
 A larger preview area and reduced list footprint are possible through layout changes. Preserve the native detail/title information and navigation affordances. Animation issues can arise from category-dependent transforms on a shared/recycled carousel view; keep shared transforms stable and reset per-page transforms on reuse. This guide does not prescribe personal category artwork or offsets.
 
@@ -86,6 +86,10 @@ Read docs/games/x68000.md. XSP VERTICAL ON must occur after game graphics initia
 
 Read docs/research/spelunkomp.md before proposing experiments. Do not mistake57 headless FPS for on-screen performance or the4096 limit for screen resolution. No new tests were run while preparing this guide. Keep experiments isolated from already-working FBNeo routes and production saves. Permission for a documentation project is not permission for game launches, driver installs, clock changes or kernel changes.
 
+## Keeping these notes useful
+
+Keep the front page close to its existing layout. Put Vectrex details in docs/vectrex.md and brightness/device/Dawn suggestions in docs/device-and-dawn.md. Write informally: explain what helped and briefly identify changes that require custom code, without a formal feature-labeling scheme. Keep CPU Performance advice to trying it for later-generation games; no extensive mode comparison was done. Do not add game inventories, personal theme details or media.
+
 ## Local quality checks
 
-Run `python3 tools/validate_project.py`. Verify relative links, matching game IDs, complete441/58 counts, settings references, text-only content and prohibited/private strings. Keep checks proportional. Review the human-facing README separately for readability and ensure it retains the owner's lists. Never place private reasoning or raw tool output in project documents.
+Run `python3 tools/validate_project.py`. Verify relative links, matching game IDs, the historical 441 additions, current 42 SLOW entries and three additional CV1000 cautions, settings references, text-only content and prohibited/private strings. Keep checks proportional. Review the human-facing README separately for readability and ensure it retains the owner's lists. Never place private reasoning or raw tool output in project documents.

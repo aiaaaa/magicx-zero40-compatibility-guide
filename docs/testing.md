@@ -1,16 +1,16 @@
 # What a result means
 
-The initial arcade pass used short startup/attract/early-gameplay checks. Its screening threshold was roughly95% of the selected game's/core's expected refresh rate, followed by visual review and separate control checks where needed. Later owner play superseded older inconclusive probes for some titles, including EspgaludaII and Space Dungeon.
+The initial arcade pass used short startup/attract/early-gameplay checks. Its screening threshold was roughly95% of the selected game's/core's expected refresh rate, followed by visual review and separate control checks where needed. Later owner play and corrections supersede early probes, including the more cautious CV1000 results in the README.
 
 | Catalogue status | Meaning |
 |---|---|
 |`user_accepted`|Explicit later gameplay approval in the reference setup; still not a full-game guarantee.|
 |`retained_short_check`|Addition retained after short checks and/or review history; read individual evidence.|
 |`stock_retained`|Present originally and retained; inclusion in the owner's working list does not mean this project re-benchmarked it.|
-|`unresolved`|Still in OMIT for the recorded reason.|
-|`owner_reported_working_still_omit`|Downwell: owner describes working, but review-category promotion was not recorded.|
+|`unresolved`|In SLOW or separately noted as unresolved after later review.|
+|`no_longer_reviewed`|Historical entry no longer in the active review setup; no new working claim.|
 
-OMIT is a review queue. A startup issue, awkward analog control, corrupt display and low FPS are different problems. Neither an empty heart nor a favorite is a benchmark. Public data deliberately contains no personal favorites, history or review-event log.
+The old OMIT queue has been retired. SLOW and the additional CV1000 cautions are covered in the [current notes](unresolved-games.md). A startup issue, awkward analog control, corrupt display and low FPS are different problems. Neither an empty heart nor a favorite is a benchmark. Public data deliberately contains no personal favorites, history or review-event log.
 
 ## Repeating a meaningful check
 

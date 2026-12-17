@@ -8,7 +8,7 @@ Credit: [wjhrdy/downwell-gamepad-patch](https://github.com/wjhrdy/downwell-gamep
 
 The local additions consume physical Up/Down on press and release, leaving left/right and action behavior intact. This prevents accidental vertical D-pad input from becoming horizontal movement. Onscreen button graphics were hidden with the game's own **Options → Buttons → Off** setting. Hiding graphics is distinct from disabling their touch hit areas.
 
-The owner now describes the game as working; its launcher record still sits in OMIT without a recorded final promotion. This guide preserves both facts. Review sustained movement/jump and menu behavior before treating the setup as finished on another device.
+The game was accepted and moved out of the old review list. Check sustained movement/jump and menu behavior when adapting controls on another device.
 
 Keep a persistent signing key for your own patched updates. `install -r` preserves app data only when Android accepts the signing/version relationship. An incompatible signature is not permission to uninstall and lose existing progress. Preserve your saves before any package migration.
 

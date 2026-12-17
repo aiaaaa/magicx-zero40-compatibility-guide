@@ -38,7 +38,7 @@ Exact routes matter (a working arcade version does not establish that its consol
 - Under Defeat
 - Ghost blade - some frame skipping but enjoyable
 
-These used Flycast 2.4 with game-specific rotation and, for the finished layout, a custom Android presentation layer. Battle Crust also needs its own locally created startup checkpoint for our boot-and-go setup. See the [Dreamcast instructions](docs/games/dreamcast.md); stock Flycast plus an INI file alone does not reproduce every presentation change.
+The original seven entries used Flycast 2.4 with game-specific rotation and, for the finished layout, a custom Android presentation layer. Battle Crust also needs its own locally created startup checkpoint for our boot-and-go setup. See the [Dreamcast instructions](docs/games/dreamcast.md); Ghost Blade used a separate newer Flycast build. Stock Flycast plus an INI file alone does not reproduce every presentation change.
 
 ### Sega Saturn
 
@@ -91,29 +91,25 @@ These used Flycast 2.4 with game-specific rotation and, for the finished layout,
 
 ## Games that are not working acceptably in our current setup
 
-This means **unresolved on the tested setup**, not “impossible on Zero40.” Some fail on speed; others still need startup, graphics or control work. The [complete 58-entry OMIT document](docs/unresolved-games.md) includes the titles missing from this shorter list and the reason each was retained.
+This means **unresolved on the tested setup**, not “impossible on Zero40.” Some fail on speed; others still need startup, graphics or control work. The [full SLOW and unresolved notes](docs/unresolved-games.md) cover the entries missing from this shorter list.
 
 ### Sega Dreamcast
 
-- Ghost Blade
 - Karous
 - Radirgy
 - Shikigami no Shiro II / Castle of Shikigami 2
 - Triggerheart Exelica
 - Trizeal
 
-Trying Redream did not produce an accepted result for these. Performance mode did not rescue Radirgy or Karous in the owner's checks.
+These remained too slow in our checks; trying Redream did not produce an accepted result.
 
 ### Sega Saturn
 
-- Shienryuu
 - Layer Section / RayForce
-- Kyuukyoku Tiger II Plus
 - Skull Fang
 - Crimewave
-- Sonic Wings Special
 
-No Saturn title was confirmed for the working list. These are the attempted titles.
+These remain in SLOW. The two accepted Saturn entries are listed above.
 
 ### Taito G-NET — PlayStation-derived
 
@@ -177,18 +173,19 @@ No Saturn title was confirmed for the working list. These are the attempted titl
 ### Konami Polygonet hardware
 
 - Poly-Net Warriors
-- Polygonet Commanders
 
 ### Hyperstone-based hardware
 
 - G-Stream G2020
 - X2222
 
-Other OMIT entries include Pirate Ship, Slither, Block Gal, Draco, Gaiapolis and several games needing first-boot initialization. These remain visible in the [full review list](docs/unresolved-games.md), rather than being silently dropped.
+The [full review list](docs/unresolved-games.md) covers all 42 entries in the saved SLOW list, plus the CV1000 cautions above.
 
 ## Other improvements to the Zero40
 
-**CPU presets.** Use Dawn's per-game Performance setting for demanding games that benefit from it. It requests a 1.8 GHz minimum and maximum on this device; thermal/power management can still reduce actual clock speed. It is the supported preset, not an overclock. We kept lighter games on the inherited policy rather than forcing everything to Performance. [Instructions and numeric mappings](docs/setup.md#cpu-presets).
+**CPU presets.** For later-generation games, try turning on Performance in Dawn's game settings. We haven't done extensive comparisons between modes. [Where to find it](docs/setup.md#cpu-presets).
+
+**Vectrex.** We’ve also worked through display settings, touchscreen light-pen controls, and workarounds for 3D imager titles. See the [Vectrex notes](docs/vectrex.md) for setup tips and an optional overlay toggle.
 
 **Portrait layout.** The reference layout places a 480×640 gameplay area at the top of the 480×800 screen, leaving a 160-pixel strip below. This is a layout target, not a claim of pixel-perfect integer scaling for every game. RetroArch overrides and standalone-emulator presentation need different handling. [Display setup](docs/display.md).
 
@@ -200,13 +197,14 @@ Other OMIT entries include Pirate Ship, Slither, Block Gal, Draco, Gaiapolis and
 - Optional removal of splash/transition branding while keeping the useful text; boot visuals can also be customized separately.
 - A **Close and restart Dawn** setting that first closes configured game apps, preventing an old game from reappearing.
 - A **Favorites edit lock** that blocks accidental heart changes and deletion inside Favorites while allowing the game-settings button. This protects the favorite list, not save files.
-- Multiple review-marker colors: red Favorite, green Ready, yellow Fix, purple as an additional marker, plus Unmarked. Only red belongs in Favorites; a marker alone does not move a game.
+- Green and red Favorites, with green first; separate review markers and a locked brown marker for SLOW.
 - More space for game previews, compact `Game Name (System ID)` list titles, and the full revision/region information retained in the detail area.
 - Scrolling, focus and selection fixes for long game lists; pending-change persistence and a review journal to help recover accidental edits.
+- Manual brightness, Smart Backlight off, and an added brightness slider in the volume panel.
 - Smaller RetroArch startup notifications instead of a large centered banner.
 - Preserving customizations through Dawn 1.04, with an in-place return to the preceding custom build tested before settling on 1.04.
 
-These are descriptions of custom work, **not claims that stock Dawn exposes all these options**. Personal home icons, fonts and custom publisher/system browsing collections are deliberately outside this project. Detailed implementation guidance is separate in [the agent instructions](AGENTS.md).
+Some of these are changes we made ourselves. See [device and Dawn suggestions](docs/device-and-dawn.md) for brightness, Favorites and navigation notes. Personal home icons and fonts are outside this guide.
 
 ## Spelunkomp notes
 
@@ -222,7 +220,7 @@ A large GPU-resident task, fewer render/copy transitions, or a better CPU blitte
 
 ## Contributing and creating the repository
 
-Use the [issue templates](.github/ISSUE_TEMPLATE/compatibility.yml) to report a working title, regression or better configuration. Read [CONTRIBUTING.md](CONTRIBUTING.md) for evidence and credit guidelines.
+Open an [issue](https://github.com/aiaaaa/magicx-zero40-compatibility-guide/issues/new) to report a working title, regression or better configuration. Read [CONTRIBUTING.md](CONTRIBUTING.md) for evidence and credit guidelines.
 
 
 ## Other Starting Documents

@@ -1,12 +1,12 @@
-# Dreamcast: seven approved reference games
+# Dreamcast setup
 
-The approved engine is [Flycast2.4](https://github.com/flyinghead/flycast/releases/tag/v2.4). The reference Android app was adapted for a top-aligned portrait game surface and, in Battle Crust, a controller alias. The native engine was unchanged. No APK, game data, VMU, save state or artwork is included here.
+The original seven entries used [Flycast2.4](https://github.com/flyinghead/flycast/releases/tag/v2.4). The reference Android app was adapted for a top-aligned portrait game surface and, in Battle Crust, a controller alias. The native engine was unchanged. No APK, game data, VMU, save state or artwork is included here.
 
 ## Shared baseline and limitations
 
 [reference-performance.ini](../../settings/flycast/reference-performance.ini) records the selected numeric/boolean settings, excluding device-specific paths, accounts and unrelated games. Important observations: dynarec enabled; SH4 clock100; render resolution480; threaded rendering enabled; DSP disabled; framebuffer emulation, fog and modifier volumes disabled; `pvr.AutoSkipFrame=2`; vsync disabled. These are compromises in the accepted setup, not a fidelity recommendation for every game. The raw renderer value `pvr.rend=4` is recorded rather than silently translated across potentially different builds; verify the corresponding renderer label in your exact version.
 
-Automatic frame skipping means a near60 FPS display does not prove every unique frame was rendered. The acceptance evidence here is the owner's play experience. The reference Dawn entries inherit the global CPU policy; use Performance as a controlled comparison if needed, not as a retroactive claim about every trial.
+Automatic frame skipping means a near60 FPS display does not prove every unique frame was rendered. The acceptance evidence here is the owner's play experience. For later-generation games, you can try Dawn’s Performance setting; we have not compared modes extensively.
 
 ## Per-game rotation and boot requirements
 
@@ -45,6 +45,8 @@ The local input adaptation maps Android Select109 to R103, on both press and rel
 
 The accepted geometry places gameplay480×640 at the top of the480×800 screen. Reproducing that layout required adjusting Flycast's Android view/surface presentation; the INI files alone do not implement it. The lower strip can remain blank. The guide makes no universal integer-scaling claim and includes no images or their locations.
 
-## Unsuccessful trials
+## Later fixes and remaining slow entries
 
-Ghost Blade, Karous, Radirgy, Shikigami no ShiroII, Triggerheart Exelica and Trizeal were retained for review. Trying Redream did not yield an accepted result. ShikigamiII was reported near40 FPS with rapid fire; Radirgy and Karous remained unacceptable even in the owner's Performance-mode checks. These are bounded observations, not a proof that future emulators cannot improve them.
+Ghost Blade was later accepted with some frame skipping on a separate, newer Flycast development build with full-MMU support. Its working setup used real BIOS mode, including the per-game `UseReios=no` setting, and rotation. Keep that setup separate from the original Flycast 2.4 profile and its saves; the older unsuccessful Redream trial is no longer the current result.
+
+Karous, Radirgy, Shikigami no Shiro II, Triggerheart Exelica and Trizeal remain in SLOW. Trying Redream did not produce an accepted result for those. See the [current review notes](../unresolved-games.md).

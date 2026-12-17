@@ -1,6 +1,6 @@
 {
   "snapshot_date": "2026-12-12",
-  "scope": "441 reference TATE additions, all58 OMIT entries, and selected stock titles from the requested guide; no source/media data.",
+  "scope": "Original December 12 catalogue and 441-entry additions snapshot retained; review results corrected through December 15 and the owner’s later README notes. No new inventory entries or source/media data.",
   "games": [
     {
       "id": "005",
@@ -91,14 +91,14 @@
       "title": "A Day In Space (31/03/87)",
       "system_id": "Arcade (see core)",
       "status": "unresolved",
-      "review_category": "OMIT",
+      "review_category": "SLOW",
       "added_to_reference_tate": false,
       "core_key": "mame2026",
       "emulator": "MAME (additional Dec 2026 build)",
       "cpu_mode": "inherit",
-      "evidence": "retained review entry; does not establish permanent incompatibility",
+      "evidence": "retained in SLOW after owner review; saved list checked December 15, 2026",
       "issue": "performance",
-      "notes": ""
+      "notes": "Remains in SLOW; earlier setup or control changes did not establish an acceptable overall result."
     },
     {
       "id": "android_sawblades",
@@ -133,28 +133,28 @@
       "title": "Aero Fighters Special (USA)",
       "system_id": "Arcade (see core)",
       "status": "unresolved",
-      "review_category": "OMIT",
+      "review_category": "SLOW",
       "added_to_reference_tate": false,
-      "core_key": "mame2003_plus",
-      "emulator": "MAME 2003-Plus",
-      "cpu_mode": "inherit",
-      "evidence": "retained review entry; does not establish permanent incompatibility",
+      "core_key": "mame2010",
+      "emulator": "MAME 2010 (0.139)",
+      "cpu_mode": "performance",
+      "evidence": "retained in SLOW after owner review; saved list checked December 15, 2026",
       "issue": "graphics",
-      "notes": ""
+      "notes": "Remains in SLOW; earlier setup or control changes did not establish an acceptable overall result."
     },
     {
       "id": "aerofgtsg",
       "title": "Aero Fighters Special (VER 1.00G)",
       "system_id": "Arcade (see core)",
       "status": "unresolved",
-      "review_category": "OMIT",
+      "review_category": "SLOW",
       "added_to_reference_tate": false,
       "core_key": "mame2026",
       "emulator": "MAME (additional Dec 2026 build)",
       "cpu_mode": "inherit",
-      "evidence": "retained review entry; does not establish permanent incompatibility",
+      "evidence": "retained in SLOW after owner review; saved list checked December 15, 2026",
       "issue": "graphics",
-      "notes": ""
+      "notes": "Remains in SLOW; earlier setup or control changes did not establish an acceptable overall result."
     },
     {
       "id": "agallet",
@@ -454,15 +454,15 @@
       "id": "bikkuric",
       "title": "Bikkuri Card (Japan)",
       "system_id": "Arcade (see core)",
-      "status": "unresolved",
-      "review_category": "OMIT",
+      "status": "user_accepted",
+      "review_category": "TATE",
       "added_to_reference_tate": false,
-      "core_key": "fbneo2026",
-      "emulator": "FinalBurn Neo (additional Dec 2026 build)",
+      "core_key": "mame2026",
+      "emulator": "MAME (additional Dec 2026 build)",
       "cpu_mode": "inherit",
-      "evidence": "retained review entry; does not establish permanent incompatibility",
-      "issue": "startup",
-      "notes": ""
+      "evidence": "later owner gameplay acceptance, December 13, 2026",
+      "issue": "",
+      "notes": "Accepted after the older review snapshot; not a complete playthrough claim."
     },
     {
       "id": "birdtry",
@@ -538,15 +538,15 @@
       "id": "blockgal",
       "title": "Block Gal (MC-8123B, 317-0029)",
       "system_id": "Arcade (see core)",
-      "status": "unresolved",
-      "review_category": "OMIT",
+      "status": "no_longer_reviewed",
+      "review_category": "ARCHIVED",
       "added_to_reference_tate": false,
       "core_key": "mame2003_plus",
       "emulator": "MAME 2003-Plus",
       "cpu_mode": "inherit",
-      "evidence": "retained review entry; does not establish permanent incompatibility",
+      "evidence": "removed from the active review setup after owner review, December 13, 2026",
       "issue": "controls",
-      "notes": ""
+      "notes": "Retained here only as an earlier review record; absent from the current SLOW list. No working result is claimed."
     },
     {
       "id": "bmxstunts",
@@ -651,28 +651,28 @@
       "title": "Brave Blade (VER 1.40G)",
       "system_id": "Arcade (see core)",
       "status": "unresolved",
-      "review_category": "OMIT",
+      "review_category": "SLOW",
       "added_to_reference_tate": false,
       "core_key": "mame2026",
       "emulator": "MAME (additional Dec 2026 build)",
       "cpu_mode": "inherit",
-      "evidence": "retained review entry; does not establish permanent incompatibility",
+      "evidence": "retained in SLOW after owner review; saved list checked December 15, 2026",
       "issue": "performance",
-      "notes": ""
+      "notes": "Remains in SLOW; earlier setup or control changes did not establish an acceptable overall result."
     },
     {
       "id": "brvblade",
       "title": "Brave Blade (World)",
       "system_id": "Arcade (see core)",
       "status": "unresolved",
-      "review_category": "OMIT",
+      "review_category": "SLOW",
       "added_to_reference_tate": false,
       "core_key": "mame2003_plus",
       "emulator": "MAME 2003-Plus",
       "cpu_mode": "inherit",
-      "evidence": "retained review entry; does not establish permanent incompatibility",
+      "evidence": "retained in SLOW after owner review; saved list checked December 15, 2026",
       "issue": "performance",
-      "notes": ""
+      "notes": "Remains in SLOW; earlier setup or control changes did not establish an acceptable overall result."
     },
     {
       "id": "breakout",
@@ -791,14 +791,14 @@
       "title": "Cat and Mouse (type 02 program)",
       "system_id": "Arcade (see core)",
       "status": "unresolved",
-      "review_category": "OMIT",
+      "review_category": "SLOW",
       "added_to_reference_tate": false,
       "core_key": "mame2026",
       "emulator": "MAME (additional Dec 2026 build)",
       "cpu_mode": "performance",
-      "evidence": "retained review entry; does not establish permanent incompatibility",
+      "evidence": "retained in SLOW after owner review; saved list checked December 15, 2026",
       "issue": "performance",
-      "notes": ""
+      "notes": "Remains in SLOW; earlier setup or control changes did not establish an acceptable overall result."
     },
     {
       "id": "catacomb",
@@ -973,14 +973,14 @@
       "title": "Crimewave",
       "system_id": "Saturn",
       "status": "unresolved",
-      "review_category": "OMIT",
+      "review_category": "SLOW",
       "added_to_reference_tate": false,
       "core_key": "yabasanshioro2-sa",
-      "emulator": "Yaba Sanshiro 2 Pro (trial)",
+      "emulator": "Yaba Sanshiro 2 Pro",
       "cpu_mode": "inherit",
-      "evidence": "retained review entry; does not establish permanent incompatibility",
+      "evidence": "retained in SLOW after owner review; saved list checked December 15, 2026",
       "issue": "no accepted result",
-      "notes": ""
+      "notes": "Remains in SLOW; earlier setup or control changes did not establish an acceptable overall result."
     },
     {
       "id": "curvebal",
@@ -1239,28 +1239,28 @@
       "title": "DoDonPachi Dai-Fukkatsu Black Label (Japan, 2010/1/18 BLACK LABEL)",
       "system_id": "Arcade (see core)",
       "status": "unresolved",
-      "review_category": "OMIT",
+      "review_category": "SLOW",
       "added_to_reference_tate": false,
       "core_key": "fbneo2026",
       "emulator": "FinalBurn Neo (additional Dec 2026 build)",
       "cpu_mode": "performance",
-      "evidence": "retained review entry; does not establish permanent incompatibility",
+      "evidence": "retained in SLOW after owner review; saved list checked December 15, 2026",
       "issue": "performance",
-      "notes": ""
+      "notes": "Remains in SLOW; earlier setup or control changes did not establish an acceptable overall result."
     },
     {
       "id": "ddpdfk",
       "title": "DoDonPachi Dai-Fukkatsu Ver 1.5 (Japan, 2008/06/23 MASTER VER 1.5)",
       "system_id": "CV1000",
-      "status": "retained_short_check",
-      "review_category": "TATE",
+      "status": "unresolved",
+      "review_category": "SLOW",
       "added_to_reference_tate": true,
       "core_key": "fbneo2026",
       "emulator": "FinalBurn Neo (additional Dec 2026 build)",
       "cpu_mode": "performance",
-      "evidence": "short device check; not a full playthrough",
+      "evidence": "retained in SLOW after owner review; saved list checked December 15, 2026",
       "issue": "",
-      "notes": ""
+      "notes": "Slowdown around bombs and some bosses; later play supersedes the early short check."
     },
     {
       "id": "ddpdoj",
@@ -1281,14 +1281,14 @@
       "title": "DoDonPachi Dai-Ou-Jou Tamashii (V201, China)",
       "system_id": "Arcade (see core)",
       "status": "unresolved",
-      "review_category": "OMIT",
+      "review_category": "SLOW",
       "added_to_reference_tate": false,
       "core_key": "fbneo2026",
       "emulator": "FinalBurn Neo (additional Dec 2026 build)",
       "cpu_mode": "performance",
-      "evidence": "retained review entry; does not establish permanent incompatibility",
+      "evidence": "retained in SLOW after owner review; saved list checked December 15, 2026",
       "issue": "performance",
-      "notes": ""
+      "notes": "Remains in SLOW; earlier setup or control changes did not establish an acceptable overall result."
     },
     {
       "id": "ddp2",
@@ -1406,29 +1406,29 @@
       "id": "android_downwell",
       "title": "Downwell",
       "system_id": "Android",
-      "status": "owner_reported_working_still_omit",
-      "review_category": "OMIT",
+      "status": "user_accepted",
+      "review_category": "TATE",
       "added_to_reference_tate": false,
       "core_key": "downwell-sa",
       "emulator": "Android, gamepad patch",
-      "cpu_mode": "inherit",
-      "evidence": "retained review entry; does not establish permanent incompatibility",
-      "issue": "review/promotion not recorded",
-      "notes": "Owner reports working in this guide draft, but still retained in OMIT at snapshot. Controls patched; formal promotion not recorded."
+      "cpu_mode": "performance",
+      "evidence": "later owner gameplay acceptance, December 13, 2026",
+      "issue": "",
+      "notes": "Accepted after the older review snapshot; not a complete playthrough claim."
     },
     {
       "id": "draco",
       "title": "Draco",
       "system_id": "Arcade (see core)",
-      "status": "unresolved",
-      "review_category": "OMIT",
+      "status": "user_accepted",
+      "review_category": "TATE",
       "added_to_reference_tate": false,
       "core_key": "mame2010",
       "emulator": "MAME 2010 (0.139)",
       "cpu_mode": "inherit",
-      "evidence": "retained review entry; does not establish permanent incompatibility",
-      "issue": "controls",
-      "notes": ""
+      "evidence": "later owner gameplay acceptance, December 13, 2026",
+      "issue": "",
+      "notes": "Accepted after the older review snapshot; not a complete playthrough claim."
     },
     {
       "id": "dragnblz",
@@ -1546,15 +1546,15 @@
       "id": "espgal2",
       "title": "Espgaluda II (Japan, 2005/11/14.MASTER VER.)",
       "system_id": "CV1000",
-      "status": "user_accepted",
-      "review_category": "TATE",
+      "status": "unresolved",
+      "review_category": "REVIEW",
       "added_to_reference_tate": true,
       "core_key": "fbneo2026",
       "emulator": "FinalBurn Neo (additional Dec 2026 build)",
       "cpu_mode": "performance",
-      "evidence": "user gameplay approval",
-      "issue": "",
-      "notes": "User-approved on existing FBNeo route; do not classify as an unsuccessful Spelunkomp game."
+      "evidence": "later owner correction in the README supersedes earlier short checks",
+      "issue": "Performance",
+      "notes": "Too much slowdown for the working recommendations; this caution is separate from membership in the saved SLOW list."
     },
     {
       "id": "cexplore",
@@ -1701,14 +1701,14 @@
       "title": "Five a Side Soccer (ver UAA)",
       "system_id": "Arcade (see core)",
       "status": "unresolved",
-      "review_category": "OMIT",
+      "review_category": "SLOW",
       "added_to_reference_tate": false,
       "core_key": "mame2010",
       "emulator": "MAME 2010 (0.139)",
       "cpu_mode": "inherit",
-      "evidence": "retained review entry; does not establish permanent incompatibility",
+      "evidence": "retained in SLOW after owner review; saved list checked December 15, 2026",
       "issue": "performance",
-      "notes": "Initialization progressed, but subsequent ROM test reported bad devices; cause unresolved."
+      "notes": "Remains in SLOW; earlier setup or control changes did not establish an acceptable overall result."
     },
     {
       "id": "cfboy0a1",
@@ -1728,15 +1728,15 @@
       "id": "cflyball",
       "title": "Flying Ball (DECO Cassette) (US)",
       "system_id": "Arcade (see core)",
-      "status": "unresolved",
-      "review_category": "OMIT",
+      "status": "user_accepted",
+      "review_category": "TATE",
       "added_to_reference_tate": false,
       "core_key": "fbneo2026",
       "emulator": "FinalBurn Neo (additional Dec 2026 build)",
       "cpu_mode": "inherit",
-      "evidence": "retained review entry; does not establish permanent incompatibility",
-      "issue": "startup",
-      "notes": ""
+      "evidence": "later owner gameplay acceptance, December 13, 2026",
+      "issue": "",
+      "notes": "Accepted after the older review snapshot; not a complete playthrough claim."
     },
     {
       "id": "fourplay",
@@ -1771,28 +1771,28 @@
       "title": "G-Stream G2020",
       "system_id": "Arcade (see core)",
       "status": "unresolved",
-      "review_category": "OMIT",
+      "review_category": "SLOW",
       "added_to_reference_tate": false,
       "core_key": "fbneo2026",
       "emulator": "FinalBurn Neo (additional Dec 2026 build)",
       "cpu_mode": "performance",
-      "evidence": "retained review entry; does not establish permanent incompatibility",
+      "evidence": "retained in SLOW after owner review; saved list checked December 15, 2026",
       "issue": "performance",
-      "notes": ""
+      "notes": "Remains in SLOW; earlier setup or control changes did not establish an acceptable overall result."
     },
     {
       "id": "gaiapols",
       "title": "Gaiapolis (ver EAF)",
       "system_id": "Arcade (see core)",
       "status": "unresolved",
-      "review_category": "OMIT",
+      "review_category": "SLOW",
       "added_to_reference_tate": false,
       "core_key": "fbneo2026",
       "emulator": "FinalBurn Neo (additional Dec 2026 build)",
       "cpu_mode": "inherit",
-      "evidence": "retained review entry; does not establish permanent incompatibility",
+      "evidence": "retained in SLOW after owner review; saved list checked December 15, 2026",
       "issue": "performance",
-      "notes": "Boots; retained for performance review."
+      "notes": "Remains in SLOW; earlier setup or control changes did not establish an acceptable overall result."
     },
     {
       "id": "gground",
@@ -1966,15 +1966,15 @@
       "id": "dc_ghost_blade",
       "title": "Ghost Blade",
       "system_id": "Dreamcast",
-      "status": "unresolved",
-      "review_category": "OMIT",
+      "status": "user_accepted",
+      "review_category": "TATE",
       "added_to_reference_tate": false,
-      "core_key": "redream-sa",
-      "emulator": "Redream (retry unsuccessful)",
-      "cpu_mode": "inherit",
-      "evidence": "retained review entry; does not establish permanent incompatibility",
-      "issue": "no accepted result",
-      "notes": "Unresolved startup/performance; Redream retry not accepted."
+      "core_key": "flycast-ghost-sa",
+      "emulator": "Flycast development build (separate profile)",
+      "cpu_mode": "performance",
+      "evidence": "later owner gameplay acceptance, December 13, 2026",
+      "issue": "",
+      "notes": "Accepted with some frame skipping on a separate newer Flycast build with full-MMU support and real BIOS mode; older Redream result superseded."
     },
     {
       "id": "gmgalax",
@@ -2079,14 +2079,14 @@
       "title": "Grid Seeker: Project Storm Hammer (Ver 1.3O)",
       "system_id": "Arcade (see core)",
       "status": "unresolved",
-      "review_category": "OMIT",
+      "review_category": "SLOW",
       "added_to_reference_tate": false,
       "core_key": "fbneo2026",
       "emulator": "FinalBurn Neo (additional Dec 2026 build)",
       "cpu_mode": "performance",
-      "evidence": "retained review entry; does not establish permanent incompatibility",
+      "evidence": "retained in SLOW after owner review; saved list checked December 15, 2026",
       "issue": "performance",
-      "notes": ""
+      "notes": "Remains in SLOW; earlier setup or control changes did not establish an acceptable overall result."
     },
     {
       "id": "gundealr",
@@ -2163,14 +2163,14 @@
       "title": "Gunlock (Ver 2.3O 1994/01/20)",
       "system_id": "Arcade (see core)",
       "status": "unresolved",
-      "review_category": "OMIT",
+      "review_category": "SLOW",
       "added_to_reference_tate": false,
       "core_key": "fbneo2026",
       "emulator": "FinalBurn Neo (additional Dec 2026 build)",
       "cpu_mode": "performance",
-      "evidence": "retained review entry; does not establish permanent incompatibility",
+      "evidence": "retained in SLOW after owner review; saved list checked December 15, 2026",
       "issue": "performance",
-      "notes": ""
+      "notes": "Remains in SLOW; earlier setup or control changes did not establish an acceptable overall result."
     },
     {
       "id": "guwange",
@@ -2373,28 +2373,28 @@
       "title": "Ibara (Japan, 2005/03/22 MASTER VER.., '06. 3. 7 ver.)",
       "system_id": "Arcade (see core)",
       "status": "unresolved",
-      "review_category": "OMIT",
+      "review_category": "SLOW",
       "added_to_reference_tate": false,
       "core_key": "fbneo2026",
       "emulator": "FinalBurn Neo (additional Dec 2026 build)",
       "cpu_mode": "performance",
-      "evidence": "retained review entry; does not establish permanent incompatibility",
+      "evidence": "retained in SLOW after owner review; saved list checked December 15, 2026",
       "issue": "performance",
-      "notes": ""
+      "notes": "Remains in SLOW; earlier setup or control changes did not establish an acceptable overall result."
     },
     {
       "id": "ibarablk",
       "title": "Ibara Kuro Black Label (Japan, 2006/02/06. MASTER VER.)",
       "system_id": "Arcade (see core)",
       "status": "unresolved",
-      "review_category": "OMIT",
+      "review_category": "SLOW",
       "added_to_reference_tate": false,
       "core_key": "fbneo2026",
       "emulator": "FinalBurn Neo (additional Dec 2026 build)",
       "cpu_mode": "performance",
-      "evidence": "retained review entry; does not establish permanent incompatibility",
+      "evidence": "retained in SLOW after owner review; saved list checked December 15, 2026",
       "issue": "performance",
-      "notes": ""
+      "notes": "Remains in SLOW; earlier setup or control changes did not establish an acceptable overall result."
     },
     {
       "id": "igmo",
@@ -2695,14 +2695,14 @@
       "title": "Karous",
       "system_id": "Dreamcast",
       "status": "unresolved",
-      "review_category": "OMIT",
+      "review_category": "SLOW",
       "added_to_reference_tate": false,
       "core_key": "redream-sa",
       "emulator": "Redream (retry unsuccessful)",
       "cpu_mode": "performance",
-      "evidence": "retained review entry; does not establish permanent incompatibility",
+      "evidence": "retained in SLOW after owner review; saved list checked December 15, 2026",
       "issue": "no accepted result",
-      "notes": "Flycast and Redream trials not acceptable; user found no FPS improvement in Performance."
+      "notes": "Remains in SLOW; earlier setup or control changes did not establish an acceptable overall result."
     },
     {
       "id": "ket",
@@ -2737,14 +2737,14 @@
       "title": "Konami 80's AC Special (GC826 VER. EAA)",
       "system_id": "Arcade (see core)",
       "status": "unresolved",
-      "review_category": "OMIT",
+      "review_category": "SLOW",
       "added_to_reference_tate": false,
       "core_key": "mame2026",
       "emulator": "MAME (additional Dec 2026 build)",
       "cpu_mode": "inherit",
-      "evidence": "retained review entry; does not establish permanent incompatibility",
+      "evidence": "retained in SLOW after owner review; saved list checked December 15, 2026",
       "issue": "performance",
-      "notes": "Clock setup saved; roughly160-second boot observed, performance still unacceptable."
+      "notes": "Remains in SLOW; earlier setup or control changes did not establish an acceptable overall result."
     },
     {
       "id": "kong",
@@ -2764,15 +2764,15 @@
       "id": "saturn_kyuukyoku_tiger_ii_jp",
       "title": "Kyuukyoku Tiger II Plus",
       "system_id": "Saturn",
-      "status": "unresolved",
-      "review_category": "OMIT",
+      "status": "user_accepted",
+      "review_category": "TATE",
       "added_to_reference_tate": false,
       "core_key": "yabasanshioro2-sa",
-      "emulator": "Yaba Sanshiro 2 Pro (trial)",
+      "emulator": "Yaba Sanshiro 2 Pro",
       "cpu_mode": "performance",
-      "evidence": "retained review entry; does not establish permanent incompatibility",
-      "issue": "no accepted result",
-      "notes": ""
+      "evidence": "later owner gameplay acceptance, December 13, 2026",
+      "issue": "",
+      "notes": "Accepted with minor slowdown using the native arcade/portrait setting."
     },
     {
       "id": "ladykill",
@@ -2821,14 +2821,14 @@
       "title": "Layer Section (RayForce)",
       "system_id": "Saturn",
       "status": "unresolved",
-      "review_category": "OMIT",
+      "review_category": "SLOW",
       "added_to_reference_tate": false,
       "core_key": "yabasanshioro2-sa",
-      "emulator": "Yaba Sanshiro 2 Pro (trial)",
+      "emulator": "Yaba Sanshiro 2 Pro",
       "cpu_mode": "performance",
-      "evidence": "retained review entry; does not establish permanent incompatibility",
+      "evidence": "retained in SLOW after owner review; saved list checked December 15, 2026",
       "issue": "no accepted result",
-      "notes": ""
+      "notes": "Remains in SLOW; earlier setup or control changes did not establish an acceptable overall result."
     },
     {
       "id": "levers",
@@ -3465,14 +3465,14 @@
       "title": "Muchi Muchi Pork! (Japan, 2007/ 4/17 MASTER VER.)",
       "system_id": "Arcade (see core)",
       "status": "unresolved",
-      "review_category": "OMIT",
+      "review_category": "SLOW",
       "added_to_reference_tate": false,
       "core_key": "fbneo2026",
       "emulator": "FinalBurn Neo (additional Dec 2026 build)",
       "cpu_mode": "performance",
-      "evidence": "retained review entry; does not establish permanent incompatibility",
+      "evidence": "retained in SLOW after owner review; saved list checked December 15, 2026",
       "issue": "performance",
-      "notes": "Spelunkomp MMP investigation did not reach full-speed display; see research report."
+      "notes": "Remains in SLOW; earlier setup or control changes did not establish an acceptable overall result."
     },
     {
       "id": "multiped",
@@ -3500,35 +3500,35 @@
       "cpu_mode": "performance",
       "evidence": "short device check; not a full playthrough",
       "issue": "",
-      "notes": ""
+      "notes": "All tested CV1000 titles have slowdown; this was the least troublesome and enjoyable in owner play."
     },
     {
       "id": "futaribl",
       "title": "Mushihime-Sama Futari Black Label - Another Ver (World, 2009/11/27 INTERNATIONAL BL)",
       "system_id": "CV1000",
-      "status": "retained_short_check",
-      "review_category": "TATE",
+      "status": "unresolved",
+      "review_category": "REVIEW",
       "added_to_reference_tate": true,
       "core_key": "fbneo2026",
       "emulator": "FinalBurn Neo (additional Dec 2026 build)",
       "cpu_mode": "performance",
-      "evidence": "short device check; not a full playthrough",
-      "issue": "",
-      "notes": ""
+      "evidence": "later owner correction in the README supersedes earlier short checks",
+      "issue": "Performance",
+      "notes": "Too much slowdown for the working recommendations; this caution is separate from membership in the saved SLOW list."
     },
     {
       "id": "futari15",
       "title": "Mushihime-Sama Futari Ver 1.5 (Japan, 2006/12/8.MASTER VER. 1.54.)",
       "system_id": "CV1000",
-      "status": "retained_short_check",
-      "review_category": "TATE",
+      "status": "unresolved",
+      "review_category": "REVIEW",
       "added_to_reference_tate": true,
       "core_key": "fbneo2026",
       "emulator": "FinalBurn Neo (additional Dec 2026 build)",
       "cpu_mode": "performance",
-      "evidence": "short device check; not a full playthrough",
-      "issue": "",
-      "notes": ""
+      "evidence": "later owner correction in the README supersedes earlier short checks",
+      "issue": "Performance",
+      "notes": "Too much slowdown for the working recommendations; this caution is separate from membership in the saved SLOW list."
     },
     {
       "id": "mustache",
@@ -3549,14 +3549,14 @@
       "title": "N-Sub (upright)",
       "system_id": "Arcade (see core)",
       "status": "unresolved",
-      "review_category": "OMIT",
+      "review_category": "SLOW",
       "added_to_reference_tate": false,
       "core_key": "fbneo2026",
       "emulator": "FinalBurn Neo (additional Dec 2026 build)",
       "cpu_mode": "performance",
-      "evidence": "retained review entry; does not establish permanent incompatibility",
+      "evidence": "retained in SLOW after owner review; saved list checked December 15, 2026",
       "issue": "performance",
-      "notes": ""
+      "notes": "Remains in SLOW; earlier setup or control changes did not establish an acceptable overall result."
     },
     {
       "id": "navarone",
@@ -3591,14 +3591,14 @@
       "title": "Nebulas Ray (World, NR2)",
       "system_id": "Arcade (see core)",
       "status": "unresolved",
-      "review_category": "OMIT",
+      "review_category": "SLOW",
       "added_to_reference_tate": false,
       "core_key": "fbneo2026",
       "emulator": "FinalBurn Neo (additional Dec 2026 build)",
       "cpu_mode": "performance",
-      "evidence": "retained review entry; does not establish permanent incompatibility",
+      "evidence": "retained in SLOW after owner review; saved list checked December 15, 2026",
       "issue": "performance",
-      "notes": ""
+      "notes": "Remains in SLOW; earlier setup or control changes did not establish an acceptable overall result."
     },
     {
       "id": "dc_neo_xyx",
@@ -4024,29 +4024,29 @@
       "id": "ppking",
       "title": "Ping-Pong King",
       "system_id": "Arcade (see core)",
-      "status": "unresolved",
-      "review_category": "OMIT",
+      "status": "user_accepted",
+      "review_category": "TATE",
       "added_to_reference_tate": false,
-      "core_key": "mame2010",
-      "emulator": "MAME 2010 (0.139)",
+      "core_key": "mame2026",
+      "emulator": "MAME (additional Dec 2026 build)",
       "cpu_mode": "inherit",
-      "evidence": "retained review entry; does not establish permanent incompatibility",
-      "issue": "startup",
-      "notes": ""
+      "evidence": "later owner gameplay acceptance, December 13, 2026",
+      "issue": "",
+      "notes": "Accepted after the older review snapshot; not a complete playthrough claim."
     },
     {
       "id": "pinkswts",
       "title": "Pink Sweets: Ibara Sorekara (Japan, 2006/04/06 MASTER VER....)",
       "system_id": "Arcade (see core)",
       "status": "unresolved",
-      "review_category": "OMIT",
+      "review_category": "SLOW",
       "added_to_reference_tate": false,
       "core_key": "fbneo2026",
       "emulator": "FinalBurn Neo (additional Dec 2026 build)",
       "cpu_mode": "performance",
-      "evidence": "retained review entry; does not establish permanent incompatibility",
+      "evidence": "retained in SLOW after owner review; saved list checked December 15, 2026",
       "issue": "performance",
-      "notes": ""
+      "notes": "Remains in SLOW; earlier setup or control changes did not establish an acceptable overall result."
     },
     {
       "id": "pballoon",
@@ -4066,15 +4066,15 @@
       "id": "piratesh",
       "title": "Pirate Ship (ver UAA)",
       "system_id": "Arcade (see core)",
-      "status": "unresolved",
-      "review_category": "OMIT",
+      "status": "no_longer_reviewed",
+      "review_category": "ARCHIVED",
       "added_to_reference_tate": false,
       "core_key": "mame2026",
       "emulator": "MAME (additional Dec 2026 build)",
       "cpu_mode": "inherit",
-      "evidence": "retained review entry; does not establish permanent incompatibility",
+      "evidence": "removed from the active review setup after owner review, December 13, 2026",
       "issue": "controls",
-      "notes": "Backup-memory initialization succeeded; controls still unresolved."
+      "notes": "Retained here only as an earlier review record; absent from the current SLOW list. No working result is claimed."
     },
     {
       "id": "pisces",
@@ -4151,28 +4151,28 @@
       "title": "Poly-Net Warriors (ver JAA)",
       "system_id": "Arcade (see core)",
       "status": "unresolved",
-      "review_category": "OMIT",
+      "review_category": "SLOW",
       "added_to_reference_tate": false,
       "core_key": "mame2026",
       "emulator": "MAME (additional Dec 2026 build)",
       "cpu_mode": "inherit",
-      "evidence": "retained review entry; does not establish permanent incompatibility",
+      "evidence": "retained in SLOW after owner review; saved list checked December 15, 2026",
       "issue": "performance",
-      "notes": ""
+      "notes": "Remains in SLOW; earlier setup or control changes did not establish an acceptable overall result."
     },
     {
       "id": "plygonet",
       "title": "Polygonet Commanders (ver UAA)",
       "system_id": "Arcade (see core)",
-      "status": "unresolved",
-      "review_category": "OMIT",
+      "status": "no_longer_reviewed",
+      "review_category": "ARCHIVED",
       "added_to_reference_tate": false,
       "core_key": "mame2003_plus",
       "emulator": "MAME 2003-Plus",
       "cpu_mode": "inherit",
-      "evidence": "retained review entry; does not establish permanent incompatibility",
+      "evidence": "removed from the active review setup after owner review, December 13, 2026",
       "issue": "controls",
-      "notes": ""
+      "notes": "Retained here only as an earlier review record; absent from the current SLOW list. No working result is claimed."
     },
     {
       "id": "pooyan",
@@ -4291,28 +4291,28 @@
       "title": "Psyvariar -Medium Unit- (V2.02O 2000/02/22 13:00)",
       "system_id": "Arcade (see core)",
       "status": "unresolved",
-      "review_category": "OMIT",
+      "review_category": "SLOW",
       "added_to_reference_tate": false,
       "core_key": "mame2026",
       "emulator": "MAME (additional Dec 2026 build)",
       "cpu_mode": "inherit",
-      "evidence": "retained review entry; does not establish permanent incompatibility",
+      "evidence": "retained in SLOW after owner review; saved list checked December 15, 2026",
       "issue": "performance",
-      "notes": ""
+      "notes": "Remains in SLOW; earlier setup or control changes did not establish an acceptable overall result."
     },
     {
       "id": "psyvarrv",
       "title": "Psyvariar -Revision- (V2.04J 2000/08/11 22:00)",
       "system_id": "Arcade (see core)",
       "status": "unresolved",
-      "review_category": "OMIT",
+      "review_category": "SLOW",
       "added_to_reference_tate": false,
       "core_key": "mame2026",
       "emulator": "MAME (additional Dec 2026 build)",
       "cpu_mode": "inherit",
-      "evidence": "retained review entry; does not establish permanent incompatibility",
+      "evidence": "retained in SLOW after owner review; saved list checked December 15, 2026",
       "issue": "graphics",
-      "notes": ""
+      "notes": "Remains in SLOW; earlier setup or control changes did not establish an acceptable overall result."
     },
     {
       "id": "dc_psyvariar_2",
@@ -4360,15 +4360,15 @@
       "id": "quarterb",
       "title": "Quarterback (rev 5)",
       "system_id": "Arcade (see core)",
-      "status": "unresolved",
-      "review_category": "OMIT",
+      "status": "user_accepted",
+      "review_category": "TATE",
       "added_to_reference_tate": false,
       "core_key": "fbneo2026",
       "emulator": "FinalBurn Neo (additional Dec 2026 build)",
       "cpu_mode": "inherit",
-      "evidence": "retained review entry; does not establish permanent incompatibility",
-      "issue": "startup",
-      "notes": ""
+      "evidence": "later owner gameplay acceptance, December 13, 2026",
+      "issue": "",
+      "notes": "Accepted after a narrowly scoped FBNeo input-table correction; ordinary remapping alone did not fix the tested build."
     },
     {
       "id": "quasar",
@@ -4445,14 +4445,14 @@
       "title": "Radirgy",
       "system_id": "Dreamcast",
       "status": "unresolved",
-      "review_category": "OMIT",
+      "review_category": "SLOW",
       "added_to_reference_tate": false,
       "core_key": "redream-sa",
       "emulator": "Redream (retry unsuccessful)",
       "cpu_mode": "performance",
-      "evidence": "retained review entry; does not establish permanent incompatibility",
+      "evidence": "retained in SLOW after owner review; saved list checked December 15, 2026",
       "issue": "no accepted result",
-      "notes": "Flycast and Redream trials not acceptable; user found no FPS improvement in Performance."
+      "notes": "Remains in SLOW; earlier setup or control changes did not establish an acceptable overall result."
     },
     {
       "id": "rdft",
@@ -4780,15 +4780,15 @@
       "id": "rumba",
       "title": "Rumba Lumber (rev 1)",
       "system_id": "Arcade (see core)",
-      "status": "unresolved",
-      "review_category": "OMIT",
+      "status": "user_accepted",
+      "review_category": "TATE",
       "added_to_reference_tate": false,
       "core_key": "fbneo2026",
       "emulator": "FinalBurn Neo (additional Dec 2026 build)",
       "cpu_mode": "inherit",
-      "evidence": "retained review entry; does not establish permanent incompatibility",
-      "issue": "startup",
-      "notes": ""
+      "evidence": "later owner gameplay acceptance, December 13, 2026",
+      "issue": "",
+      "notes": "Accepted after the older review snapshot; not a complete playthrough claim."
     },
     {
       "id": "runaways",
@@ -4935,14 +4935,14 @@
       "title": "Scramble Spirits (World, Floppy Based)",
       "system_id": "Arcade (see core)",
       "status": "unresolved",
-      "review_category": "OMIT",
+      "review_category": "SLOW",
       "added_to_reference_tate": false,
       "core_key": "fbneo2026",
       "emulator": "FinalBurn Neo (additional Dec 2026 build)",
       "cpu_mode": "inherit",
-      "evidence": "retained review entry; does not establish permanent incompatibility",
+      "evidence": "retained in SLOW after owner review; saved list checked December 15, 2026",
       "issue": "graphics",
-      "notes": ""
+      "notes": "Remains in SLOW; earlier setup or control changes did not establish an acceptable overall result."
     },
     {
       "id": "scregg",
@@ -4977,14 +4977,14 @@
       "title": "Sengeki Striker (Asia)",
       "system_id": "Arcade (see core)",
       "status": "unresolved",
-      "review_category": "OMIT",
+      "review_category": "SLOW",
       "added_to_reference_tate": false,
       "core_key": "fbneo2026",
       "emulator": "FinalBurn Neo (additional Dec 2026 build)",
       "cpu_mode": "inherit",
-      "evidence": "retained review entry; does not establish permanent incompatibility",
+      "evidence": "retained in SLOW after owner review; saved list checked December 15, 2026",
       "issue": "performance",
-      "notes": ""
+      "notes": "Remains in SLOW; earlier setup or control changes did not establish an acceptable overall result."
     },
     {
       "id": "nomnlnd",
@@ -5019,56 +5019,56 @@
       "title": "Shienryu (JUET 961226 V1.000)",
       "system_id": "Arcade (see core)",
       "status": "unresolved",
-      "review_category": "OMIT",
+      "review_category": "SLOW",
       "added_to_reference_tate": false,
       "core_key": "mame2003_plus",
       "emulator": "MAME 2003-Plus",
       "cpu_mode": "inherit",
-      "evidence": "retained review entry; does not establish permanent incompatibility",
+      "evidence": "retained in SLOW after owner review; saved list checked December 15, 2026",
       "issue": "graphics",
-      "notes": ""
+      "notes": "Remains in SLOW; earlier setup or control changes did not establish an acceptable overall result."
     },
     {
       "id": "saturn_shienryuu_jp",
       "title": "Shienryuu",
       "system_id": "Saturn",
-      "status": "unresolved",
-      "review_category": "OMIT",
+      "status": "no_longer_reviewed",
+      "review_category": "ARCHIVED",
       "added_to_reference_tate": false,
       "core_key": "yabasanshioro2-sa",
       "emulator": "Yaba Sanshiro 2 Pro (trial)",
       "cpu_mode": "inherit",
-      "evidence": "retained review entry; does not establish permanent incompatibility",
+      "evidence": "removed from the active review setup after owner review, December 13, 2026",
       "issue": "no accepted result",
-      "notes": ""
+      "notes": "Retained here only as an earlier review record; absent from the current SLOW list. No working result is claimed."
     },
     {
       "id": "shikigam",
       "title": "Shikigami no Shiro (V2.03J 2001/08/07 18:11)",
       "system_id": "Arcade (see core)",
       "status": "unresolved",
-      "review_category": "OMIT",
+      "review_category": "SLOW",
       "added_to_reference_tate": false,
       "core_key": "mame2026",
       "emulator": "MAME (additional Dec 2026 build)",
       "cpu_mode": "inherit",
-      "evidence": "retained review entry; does not establish permanent incompatibility",
+      "evidence": "retained in SLOW after owner review; saved list checked December 15, 2026",
       "issue": "graphics",
-      "notes": ""
+      "notes": "Remains in SLOW; earlier setup or control changes did not establish an acceptable overall result."
     },
     {
       "id": "dc_shikigami_2",
       "title": "Shikigami no Shiro II",
       "system_id": "Dreamcast",
       "status": "unresolved",
-      "review_category": "OMIT",
+      "review_category": "SLOW",
       "added_to_reference_tate": false,
       "core_key": "redream-sa",
       "emulator": "Redream (retry unsuccessful)",
       "cpu_mode": "inherit",
-      "evidence": "retained review entry; does not establish permanent incompatibility",
+      "evidence": "retained in SLOW after owner review; saved list checked December 15, 2026",
       "issue": "no accepted result",
-      "notes": "About40 FPS with rapid weapon reported; retained. Redream retry also not accepted."
+      "notes": "Remains in SLOW; earlier setup or control changes did not establish an acceptable overall result."
     },
     {
       "id": "shootbul",
@@ -5145,14 +5145,14 @@
       "title": "Skull Fang - Kuuga Gaiden",
       "system_id": "Saturn",
       "status": "unresolved",
-      "review_category": "OMIT",
+      "review_category": "SLOW",
       "added_to_reference_tate": false,
       "core_key": "yabasanshioro2-sa",
-      "emulator": "Yaba Sanshiro 2 Pro (trial)",
+      "emulator": "Yaba Sanshiro 2 Pro",
       "cpu_mode": "inherit",
-      "evidence": "retained review entry; does not establish permanent incompatibility",
+      "evidence": "retained in SLOW after owner review; saved list checked December 15, 2026",
       "issue": "no accepted result",
-      "notes": ""
+      "notes": "Remains in SLOW; earlier setup or control changes did not establish an acceptable overall result."
     },
     {
       "id": "skyarmy",
@@ -5256,29 +5256,29 @@
       "id": "slither",
       "title": "Slither (set 1)",
       "system_id": "Arcade (see core)",
-      "status": "unresolved",
-      "review_category": "OMIT",
+      "status": "user_accepted",
+      "review_category": "TATE",
       "added_to_reference_tate": false,
       "core_key": "fbneo2026",
       "emulator": "FinalBurn Neo (additional Dec 2026 build)",
       "cpu_mode": "inherit",
-      "evidence": "retained review entry; does not establish permanent incompatibility",
-      "issue": "controls",
-      "notes": "CMOS initialization succeeded; controls still unresolved."
+      "evidence": "later owner gameplay acceptance, December 13, 2026",
+      "issue": "",
+      "notes": "Accepted after the older review snapshot; not a complete playthrough claim."
     },
     {
       "id": "saturn_sonic_wings_special_jp",
       "title": "Sonic Wings Special",
       "system_id": "Saturn",
-      "status": "unresolved",
-      "review_category": "OMIT",
+      "status": "user_accepted",
+      "review_category": "TATE",
       "added_to_reference_tate": false,
       "core_key": "yabasanshioro2-sa",
-      "emulator": "Yaba Sanshiro 2 Pro (trial)",
+      "emulator": "Yaba Sanshiro 2 Pro",
       "cpu_mode": "inherit",
-      "evidence": "retained review entry; does not establish permanent incompatibility",
-      "issue": "no accepted result",
-      "notes": ""
+      "evidence": "later owner gameplay acceptance, December 13, 2026",
+      "issue": "",
+      "notes": "Accepted with minor slowdown using the native arcade/portrait setting."
     },
     {
       "id": "sos",
@@ -5438,15 +5438,15 @@
       "id": "spacefev",
       "title": "Space Fever (new version)",
       "system_id": "Arcade (see core)",
-      "status": "unresolved",
-      "review_category": "OMIT",
+      "status": "no_longer_reviewed",
+      "review_category": "ARCHIVED",
       "added_to_reference_tate": false,
       "core_key": "mame2003_plus",
       "emulator": "MAME 2003-Plus",
       "cpu_mode": "inherit",
-      "evidence": "retained review entry; does not establish permanent incompatibility",
+      "evidence": "removed from the active review setup after owner review, December 13, 2026",
       "issue": "startup",
-      "notes": ""
+      "notes": "Retained here only as an earlier review record; absent from the current SLOW list. No working result is claimed."
     },
     {
       "id": "spfghmk2",
@@ -5528,37 +5528,37 @@
       "core_key": "fbneo2026",
       "emulator": "FinalBurn Neo (additional Dec 2026 build)",
       "cpu_mode": "performance",
-      "evidence": "user gameplay approval",
+      "evidence": "owner clarification, December 13, 2026",
       "issue": "",
-      "notes": "Accepted with sound off; distinguish output muting from disabling processing. Verify core options in supplied profile."
+      "notes": "Playable with some slowdown. Sound off was only an idea, not a confirmed requirement."
     },
     {
       "id": "invqix",
       "title": "Space Invaders / Qix Silver Anniversary Edition (Ver. 2.03)",
       "system_id": "Arcade (see core)",
       "status": "unresolved",
-      "review_category": "OMIT",
+      "review_category": "SLOW",
       "added_to_reference_tate": false,
       "core_key": "mame2026",
       "emulator": "MAME (additional Dec 2026 build)",
       "cpu_mode": "inherit",
-      "evidence": "retained review entry; does not establish permanent incompatibility",
+      "evidence": "retained in SLOW after owner review; saved list checked December 15, 2026",
       "issue": "performance",
-      "notes": ""
+      "notes": "Remains in SLOW; earlier setup or control changes did not establish an acceptable overall result."
     },
     {
       "id": "sianniv",
       "title": "Space Invaders Anniversary (V2.02J 2003/09/12 20:00)",
       "system_id": "Arcade (see core)",
       "status": "unresolved",
-      "review_category": "OMIT",
+      "review_category": "SLOW",
       "added_to_reference_tate": false,
       "core_key": "mame2026",
       "emulator": "MAME (additional Dec 2026 build)",
       "cpu_mode": "inherit",
-      "evidence": "retained review entry; does not establish permanent incompatibility",
+      "evidence": "retained in SLOW after owner review; saved list checked December 15, 2026",
       "issue": "performance",
-      "notes": ""
+      "notes": "Remains in SLOW; earlier setup or control changes did not establish an acceptable overall result."
     },
     {
       "id": "invad2ct",
@@ -6181,14 +6181,14 @@
       "title": "Tenkomori Shooting (World, TKM2/VER.A1)",
       "system_id": "Arcade (see core)",
       "status": "unresolved",
-      "review_category": "OMIT",
+      "review_category": "SLOW",
       "added_to_reference_tate": false,
-      "core_key": "mame2010",
-      "emulator": "MAME 2010 (0.139)",
+      "core_key": "mame2026",
+      "emulator": "MAME (additional Dec 2026 build)",
       "cpu_mode": "inherit",
-      "evidence": "retained review entry; does not establish permanent incompatibility",
+      "evidence": "retained in SLOW after owner review; saved list checked December 15, 2026",
       "issue": "graphics",
-      "notes": ""
+      "notes": "Remains in SLOW; earlier setup or control changes did not establish an acceptable overall result."
     },
     {
       "id": "protennb",
@@ -6559,28 +6559,28 @@
       "title": "Triggerheart Exelica",
       "system_id": "Dreamcast",
       "status": "unresolved",
-      "review_category": "OMIT",
+      "review_category": "SLOW",
       "added_to_reference_tate": false,
       "core_key": "redream-sa",
       "emulator": "Redream (retry unsuccessful)",
       "cpu_mode": "inherit",
-      "evidence": "retained review entry; does not establish permanent incompatibility",
+      "evidence": "retained in SLOW after owner review; saved list checked December 15, 2026",
       "issue": "no accepted result",
-      "notes": "No accepted result after emulator retry."
+      "notes": "Remains in SLOW; earlier setup or control changes did not establish an acceptable overall result."
     },
     {
       "id": "dc_trizeal",
       "title": "Trizeal",
       "system_id": "Dreamcast",
       "status": "unresolved",
-      "review_category": "OMIT",
+      "review_category": "SLOW",
       "added_to_reference_tate": false,
       "core_key": "redream-sa",
       "emulator": "Redream (retry unsuccessful)",
       "cpu_mode": "inherit",
-      "evidence": "retained review entry; does not establish permanent incompatibility",
+      "evidence": "retained in SLOW after owner review; saved list checked December 15, 2026",
       "issue": "no accepted result",
-      "notes": "No accepted result after emulator retry."
+      "notes": "Remains in SLOW; earlier setup or control changes did not establish an acceptable overall result."
     },
     {
       "id": "tugboat",
@@ -6629,28 +6629,28 @@
       "title": "Twin Cobra II (Ver 2.1O 1995/11/30)",
       "system_id": "Arcade (see core)",
       "status": "unresolved",
-      "review_category": "OMIT",
+      "review_category": "SLOW",
       "added_to_reference_tate": false,
       "core_key": "fbneo2026",
       "emulator": "FinalBurn Neo (additional Dec 2026 build)",
       "cpu_mode": "performance",
-      "evidence": "retained review entry; does not establish permanent incompatibility",
+      "evidence": "retained in SLOW after owner review; saved list checked December 15, 2026",
       "issue": "performance",
-      "notes": ""
+      "notes": "Remains in SLOW; earlier setup or control changes did not establish an acceptable overall result."
     },
     {
       "id": "bs_twinbee",
       "title": "TwinBee (Bubble System)",
       "system_id": "Arcade (see core)",
-      "status": "unresolved",
-      "review_category": "OMIT",
+      "status": "no_longer_reviewed",
+      "review_category": "ARCHIVED",
       "added_to_reference_tate": false,
       "core_key": "fbneo2026",
       "emulator": "FinalBurn Neo (additional Dec 2026 build)",
       "cpu_mode": "inherit",
-      "evidence": "retained review entry; does not establish permanent incompatibility",
+      "evidence": "removed from the active review setup after owner review, December 13, 2026",
       "issue": "graphics",
-      "notes": ""
+      "notes": "Retained here only as an earlier review record; absent from the current SLOW list. No working result is claimed."
     },
     {
       "id": "unclepoo",
@@ -7035,28 +7035,28 @@
       "title": "X2222 (final debug?)",
       "system_id": "Arcade (see core)",
       "status": "unresolved",
-      "review_category": "OMIT",
+      "review_category": "SLOW",
       "added_to_reference_tate": false,
       "core_key": "fbneo2026",
       "emulator": "FinalBurn Neo (additional Dec 2026 build)",
       "cpu_mode": "performance",
-      "evidence": "retained review entry; does not establish permanent incompatibility",
+      "evidence": "retained in SLOW after owner review; saved list checked December 15, 2026",
       "issue": "performance",
-      "notes": ""
+      "notes": "Remains in SLOW; earlier setup or control changes did not establish an acceptable overall result."
     },
     {
       "id": "xiistag",
       "title": "XII Stag (V2.01J 2002/6/26 22:27)",
       "system_id": "Arcade (see core)",
       "status": "unresolved",
-      "review_category": "OMIT",
+      "review_category": "SLOW",
       "added_to_reference_tate": false,
       "core_key": "mame2026",
       "emulator": "MAME (additional Dec 2026 build)",
       "cpu_mode": "inherit",
-      "evidence": "retained review entry; does not establish permanent incompatibility",
+      "evidence": "retained in SLOW after owner review; saved list checked December 15, 2026",
       "issue": "graphics",
-      "notes": ""
+      "notes": "Remains in SLOW; earlier setup or control changes did not establish an acceptable overall result."
     },
     {
       "id": "yamato",
@@ -7142,5 +7142,6 @@
       "issue": "",
       "notes": ""
     }
-  ]
+  ],
+  "review_update_date": "2026-12-17"
 }

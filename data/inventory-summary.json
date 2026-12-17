@@ -7,8 +7,14 @@
   "dreamcast_additions": 7,
   "android_tate_additions": 1,
   "x68000_additions": 1,
-  "current_omit_entries": 58,
   "public_catalogue_entries": 510,
   "nds_in_scope": false,
-  "dos_in_scope": false
+  "dos_in_scope": false,
+  "original_omit_entries": 58,
+  "review_update_date": "2026-12-17",
+  "slow_snapshot_date": "2026-12-15",
+  "current_slow_entries": 42,
+  "additional_cv1000_cautions": 3,
+  "current_unresolved_entries": 45,
+  "current_omit_entries": 0
 }

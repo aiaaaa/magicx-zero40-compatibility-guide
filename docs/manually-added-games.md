@@ -82,7 +82,7 @@ These were retained after short checks and/or later owner review. They are not a
 | Disco Boy | discoboy | DISCOBOY | FinalBurn Neo (additional Dec 2026 build) | inherit | retained_short_check |
 | Disco No.1 | disco | BURGER TIME | FinalBurn Neo (additional Dec 2026 build) | inherit | retained_short_check |
 | Disco No.1 (DECO Cassette) (US) | cdiscon1 | DECO CASS | FinalBurn Neo (additional Dec 2026 build) | inherit | retained_short_check |
-| DoDonPachi Dai-Fukkatsu Ver 1.5 (Japan, 2008/06/23 MASTER VER 1.5) | ddpdfk | CV1000 | FinalBurn Neo (additional Dec 2026 build) | performance | retained_short_check |
+| DoDonPachi Dai-Fukkatsu Ver 1.5 (Japan, 2008/06/23 MASTER VER 1.5) | ddpdfk | CV1000 | FinalBurn Neo (additional Dec 2026 build) | performance | unresolved; Slowdown around bombs and some bosses; later play supersedes the early short check. |
 | DoDonPachi II - Bee Storm (World, ver. 102) | ddp2 | PGM | FinalBurn Neo (additional Dec 2026 build) | performance | retained_short_check |
 | Dommy | dommy | BURGER TIME | FinalBurn Neo (additional Dec 2026 build) | inherit | retained_short_check |
 | Donkey Kong (US set 1) | dkong | DK | FinalBurn Neo (bundled) | inherit | retained_short_check |
@@ -96,7 +96,7 @@ These were retained after short checks and/or later owner review. They are not a
 | Eeekk! | eeekk | EPOS | FinalBurn Neo (additional Dec 2026 build) | inherit | retained_short_check |
 | El Fin Del Tiempo | efdt | EFDT | FinalBurn Neo (additional Dec 2026 build) | inherit | retained_short_check |
 | Enigma II | enigma2 | ENIGMA2 | MAME 2003-Plus | inherit | retained_short_check |
-| Espgaluda II (Japan, 2005/11/14.MASTER VER.) | espgal2 | CV1000 | FinalBurn Neo (additional Dec 2026 build) | performance | user_accepted; User-approved on existing FBNeo route; do not classify as an unsuccessful Spelunkomp game. |
+| Espgaluda II (Japan, 2005/11/14.MASTER VER.) | espgal2 | CV1000 | FinalBurn Neo (additional Dec 2026 build) | performance | unresolved; Too much slowdown for the working recommendations; this caution is separate from membership in the saved SLOW list. |
 | Explorer (DECO Cassette) (US) | cexplore | DECO CASS | FinalBurn Neo (additional Dec 2026 build) | inherit | retained_short_check |
 | Fail Gate | failgate | AIRRAID | MAME (additional Dec 2026 build) | performance | retained_short_check |
 | Fantasia (940429 PCB, set 1) | fantasia | EXPRO02 | MAME 2003-Plus | inherit | retained_short_check |
@@ -217,9 +217,9 @@ These were retained after short checks and/or later owner review. They are not a
 | Ms Pac Man Twin (Argentina, set 1) | mspactwin | PAC-MAN | MAME 2003-Plus | inherit | retained_short_check |
 | Ms. Pac-Man/Galaga - 20th Anniversary Class of 1981 Reunion (V1.08) | 20pacgal | 20PACGAL | FinalBurn Neo (additional Dec 2026 build) | inherit | retained_short_check |
 | Multipede (Centipede/Millipede multigame kit) | multiped | CENTIPED | MAME (additional Dec 2026 build) | inherit | retained_short_check |
-| Mushihime-Sama (Japan, 2004/10/12.MASTER VER.) | mushisam | CV1000 | FinalBurn Neo (additional Dec 2026 build) | performance | retained_short_check |
-| Mushihime-Sama Futari Black Label - Another Ver (World, 2009/11/27 INTERNATIONAL BL) | futaribl | CV1000 | FinalBurn Neo (additional Dec 2026 build) | performance | retained_short_check |
-| Mushihime-Sama Futari Ver 1.5 (Japan, 2006/12/8.MASTER VER. 1.54.) | futari15 | CV1000 | FinalBurn Neo (additional Dec 2026 build) | performance | retained_short_check |
+| Mushihime-Sama (Japan, 2004/10/12.MASTER VER.) | mushisam | CV1000 | FinalBurn Neo (additional Dec 2026 build) | performance | retained_short_check; All tested CV1000 titles have slowdown; this was the least troublesome and enjoyable in owner play. |
+| Mushihime-Sama Futari Black Label - Another Ver (World, 2009/11/27 INTERNATIONAL BL) | futaribl | CV1000 | FinalBurn Neo (additional Dec 2026 build) | performance | unresolved; Too much slowdown for the working recommendations; this caution is separate from membership in the saved SLOW list. |
+| Mushihime-Sama Futari Ver 1.5 (Japan, 2006/12/8.MASTER VER. 1.54.) | futari15 | CV1000 | FinalBurn Neo (additional Dec 2026 build) | performance | unresolved; Too much slowdown for the working recommendations; this caution is separate from membership in the saved SLOW list. |
 | Mustache Boy (Japan) | mustache | MUSTACHE | FinalBurn Neo (additional Dec 2026 build) | inherit | retained_short_check |
 | Navarone | navarone | WARP & WARP | FinalBurn Neo (additional Dec 2026 build) | inherit | retained_short_check |
 | Nebula (DECO Cassette) (UK) | cnebula | DECO CASS | FinalBurn Neo (additional Dec 2026 build) | inherit | retained_short_check |
@@ -340,7 +340,7 @@ These were retained after short checks and/or later owner review. They are not a
 | Space Fortress (CVS) | spacefrt | CVS | MAME 2003-Plus | inherit | retained_short_check |
 | Space Guerrilla | spaceg | SPACEG | MAME 2010 (0.139) | inherit | retained_short_check |
 | Space Intruder | spaceint | ASTINVAD | MAME 2003-Plus | inherit | retained_short_check |
-| Space Invaders '95: The Attack Of Lunar Loonies (Ver 2.5O 1995/06/14) | spcinv95 | F3 | FinalBurn Neo (additional Dec 2026 build) | performance | user_accepted; Accepted with sound off; distinguish output muting from disabling processing. Verify core options in supplied profile. |
+| Space Invaders '95: The Attack Of Lunar Loonies (Ver 2.5O 1995/06/14) | spcinv95 | F3 | FinalBurn Neo (additional Dec 2026 build) | performance | user_accepted; Playable with some slowdown. Sound off was only an idea, not a confirmed requirement. |
 | Space Invaders II (Midway, cocktail) | invad2ct | MW8080BW | FinalBurn Neo (additional Dec 2026 build) | inherit | retained_short_check |
 | Space Invaders Multigame (M8.03D) | invmulti | 8080 BW | MAME (additional Dec 2026 build) | inherit | retained_short_check |
 | Space King 2 | spcking2 | ASTINVAD | MAME 2003-Plus | inherit | retained_short_check |

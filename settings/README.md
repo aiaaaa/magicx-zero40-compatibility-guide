@@ -3,7 +3,7 @@
 These files contain settings only. They are **merge fragments**, not complete replacements, an automatic installer or a guarantee that a different emulator build exposes the same options.
 
 1. Find the title in [game-settings.json](../data/game-settings.json), or run `python3 tools/show_game.py SEARCH` from the project root.
-2. Check its status. An OMIT fragment documents an unsuccessful/review configuration; it is not a recommended working fix.
+2. Check its status. A fragment for an unresolved or historical entry records an attempted configuration; it is not a recommended working fix.
 3. Back up the relevant existing file. Preserve every unrelated key, game setting and save path.
 4. Merge the specified keys. Use `tools/merge_cfg.py` for flat RetroArch files; manually merge the matching sections of Flycast INI files. Never feed an entire Flycast file to the flat-file tool.
 5. Exit the emulator normally before editing its files, then relaunch and check the result. Do not launch games automatically while another person owns the playtest.
@@ -23,6 +23,10 @@ The notifications fragment is optional UI presentation. Cho's viewport is game-s
 `reference-performance.ini` is an extract of observed settings, including compromises such as DSP off and automatic frame skipping. It is not a claim of perfect graphics or every frame rendered. `game-rotation.ini` holds game-ID sections; verify the ID of your version.
 
 The Ikaruga mapping is game-specific. The Battle Crust startup fragment is for an isolated profile **only after you create your own state**; it must not be applied to the shared profile holding other games' VMUs. Exact custom display geometry needs an Android presentation change, documented separately.
+
+## Vectrex
+
+See the [Vectrex notes](../docs/vectrex.md) for viewport, pen, imager and optional film settings. The custom core/menu changes described there are not supplied by these fragments.
 
 ## Dawn
 

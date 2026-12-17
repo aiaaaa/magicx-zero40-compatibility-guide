@@ -28,6 +28,8 @@ Seven FPS samples, five seconds apart, were taken over short matched sequences; 
 
 Mushihimesama used Performance; the others used the inherited Balanced policy. Vsync limited the readings, so they do not measure spare GPU capacity, power consumption or later-stage thermal behavior. The shader is optional: disable it when isolating a performance problem.
 
+For Vectrex viewport, vector rendering and colored-film options, see the [Vectrex notes](vectrex.md). Brightness settings are with the [device and Dawn suggestions](device-and-dawn.md#brightness).
+
 ## Smaller notifications
 
 The reference RetroArch UI uses small top text rather than centered animated loading widgets. The optional fragment is [notifications.cfg](../settings/retroarch/notifications.cfg). It changes notification presentation only; do not confuse it with game-logo removal in Dawn.

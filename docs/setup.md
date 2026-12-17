@@ -26,18 +26,9 @@ These identify emulator binaries, not game data. Obtain emulator software throug
 
 ## CPU presets
 
-For one game in Dawn's ordinary source list, open its game settings (Y on the reference controller), find the CPU/power mode setting, choose **Performance**, save and launch it normally. Menu wording can vary by Dawn build. Check that the per-game value persisted. Use Dawn's global CPU setting only if intentionally changing the default for every inheriting entry.
+For later-generation games, try turning on **Performance** in Dawn's game settings: open the ordinary source list, press **Y** for game settings on our controller, select the CPU/power mode, and save. Menu wording may vary. We have not done extensive comparisons between modes.
 
-| Scope | Inherit | Power save | Balanced | Performance |
-|---|---:|---:|---:|---:|
-|Per-game `cpuMode`|0|1|2|3|
-|Global `system.Cpu_mode`|—|0|1|2|
-
-Do not copy the per-game number into the global field. [Machine-readable reference](../settings/dawn/cpu-mode-reference.json).
-
-On the examined firmware, Power save requests1008–1200MHz, Balanced1200–1800MHz, and Performance1800–1800MHz. These are requested CPU policy limits: thermal or power constraints can reduce the actual clock. Performance does not unlock a higher maximum than Balanced. The CPU preset code was unchanged between the examined Dawn1.02 and1.04 builds. No GPU clock modification, overclock or Turnip installation is part of this guide.
-
-The reference setup inherited the normal global policy for many games, including the approved Dreamcast entries. Do not rewrite that history as “every test used Performance.” Demanding arcade entries explicitly marked Performance should reproduce that choice. Raising clocks is not a fix for bad controls, missing initialization, incompatible game revisions or a graphics bug.
+For other small changes, see [device and Dawn suggestions](device-and-dawn.md). [Vectrex setup](vectrex.md) has the accessory and display notes.
 
 ## Adding a title and applying settings
 

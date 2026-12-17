@@ -30,7 +30,9 @@ def main():
  data=json.loads((ROOT/'data/compatibility.json').read_text())['games'];settings=json.loads((ROOT/'data/game-settings.json').read_text())['games'];ids=[r['id'] for r in data]
  if len(ids)!=len(set(ids)):errors.append('Duplicate game IDs')
  if sum(r['added_to_reference_tate'] for r in data)!=441:errors.append('Expected441 additions')
- if sum(r['review_category']=='OMIT' for r in data)!=58:errors.append('Expected58 OMIT entries')
+ if sum(r['review_category']=='SLOW' for r in data)!=42:errors.append('Expected42 SLOW entries')
+ if sum(r['status']=='unresolved' for r in data)!=45:errors.append('Expected42 SLOW plus3 additional cautions')
+ if any(r['review_category']=='OMIT' for r in data):errors.append('Retired OMIT category')
  if set(ids)!={r['id'] for r in settings}:errors.append('Settings IDs differ from catalogue')
  for r in settings:
   for f in r['settings_files']:
@@ -38,7 +40,7 @@ def main():
  with (ROOT/'data/compatibility.csv').open(newline='') as f:
   csvrows=list(csv.DictReader(f))
   if {r['id'] for r in csvrows}!=set(ids):errors.append('CSV IDs differ from JSON')
- print(f'Checked {len(files)} text files; {len(ids)} catalogue entries;441 additions;58 OMIT entries.')
+ print(f'Checked {len(files)} text files; {len(ids)} catalogue entries;441 historical additions;42 SLOW entries;3 additional cautions.')
  if errors:
   print('\n'.join(errors));return 1
  print('PASS: file types, JSON/CSV, catalogue coverage, local links, settings references and private/media checks.');return 0
